@@ -1,0 +1,47 @@
+{
+ "wrapperClass": "jeg_nav_item jeg_search_wrapper jeg_search_popup_expand",
+ "form": {
+  "x": 0,
+  "y": 60,
+  "w": 375,
+  "h": 84,
+  "opacity": "1",
+  "background": "rgb(255, 255, 255)",
+  "boxShadow": "rgba(0, 0, 0, 0.09) 0px 1px 4px 0px",
+  "border": "",
+  "borderRadius": "0px",
+  "fontSize": "18px",
+  "color": "rgb(83, 88, 92)",
+  "padding": "20px"
+ },
+ "input": {
+  "x": 20,
+  "y": 81,
+  "w": 335,
+  "h": 42,
+  "opacity": "1",
+  "background": "rgb(255, 255, 255)",
+  "boxShadow": "rgba(0, 0, 0, 0.08) 0px 0px 15px 0px inset",
+  "border": "1px solid rgb(224, 224, 224)",
+  "borderRadius": "0px",
+  "fontSize": "18px",
+  "color": "rgb(0, 0, 0)",
+  "padding": "9px 40px 9px 15px"
+ },
+ "button": {
+  "x": 319,
+  "y": 61,
+  "w": 36,
+  "h": 82,
+  "opacity": "1",
+  "background": "rgba(0, 0, 0, 0)",
+  "boxShadow": "none",
+  "border": "0px none rgb(136, 136, 136)",
+  "borderRadius": "0px",
+  "fontSize": "18px",
+  "color": "rgb(136, 136, 136)",
+  "padding": "0px 10px"
+ },
+ "result": null,
+ "placeholder": "Search..."
+}

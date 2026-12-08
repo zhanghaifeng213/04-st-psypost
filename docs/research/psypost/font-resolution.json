@@ -1,0 +1,64 @@
+{
+ "fontsCheck": {
+  "archivo": true,
+  "archivoBlack": true,
+  "sourceSerif": true,
+  "fontAwesome": true
+ },
+ "fontFaceFamilies": [
+  "FontAwesome",
+  "jegicon"
+ ],
+ "widths": {
+  "siteTitle": {
+   "title": 316.27,
+   "logo": 63.14,
+   "body": 435.71
+  },
+  "arial": {
+   "title": 316.27,
+   "logo": 63.14,
+   "body": 435.71
+  },
+  "helvetica": {
+   "title": 316.27,
+   "logo": 63.14,
+   "body": 435.71
+  },
+  "archivoLoaded": {
+   "title": 284.24,
+   "logo": 53.33,
+   "body": 373.49
+  },
+  "siteLogo": {
+   "title": 632.55,
+   "logo": 126.28,
+   "body": 871.42
+  },
+  "arialLogo": {
+   "title": 632.55,
+   "logo": 126.28,
+   "body": 871.42
+  },
+  "siteBody": {
+   "title": 328.78,
+   "logo": 66.02,
+   "body": 454.25
+  },
+  "arialBody": {
+   "title": 328.78,
+   "logo": 66.02,
+   "body": 454.25
+  },
+  "serifBody": {
+   "title": 300.95,
+   "logo": 57.03,
+   "body": 403.44
+  },
+  "timesBody": {
+   "title": 300.95,
+   "logo": 57.03,
+   "body": 403.44
+  }
+ }
+}

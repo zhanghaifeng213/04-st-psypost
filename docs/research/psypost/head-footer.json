@@ -1,0 +1,848 @@
+{
+ "title": "PsyPost - Psychology News - Reporting the latest scientific research on behavior, cognition and society",
+ "htmlAttrs": {
+  "class": "js js no-applicationcache geolocation history postmessage svg websockets localstorage sessionstorage no-websqldatabase webworkers hashchange audio canvas canvastext video webgl cssgradients multiplebgs opacity rgba inlinesvg hsla supports svgclippaths smil fontface generatedcontent textshadow cssanimations backgroundsize borderimage borderradius csscolumns csscolumns-width csscolumns-span csscolumns-fill csscolumns-gap csscolumns-rule csscolumns-rulecolor csscolumns-rulestyle csscolumns-rulewidth csscolumns-breakbefore csscolumns-breakafter csscolumns-breakinside boxshadow flexbox cssreflections csstransforms csstransforms3d csstransitions indexeddb",
+  "lang": "en-US"
+ },
+ "bodyAttrs": {
+  "class": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal"
+ },
+ "head": [
+  {
+   "tag": "meta",
+   "attrs": {
+    "http-equiv": "Content-Type",
+    "content": "text/html; charset=UTF-8"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "viewport",
+    "content": "width=device-width, initial-scale=1, user-scalable=yes"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "profile",
+    "href": "http://gmpg.org/xfn/11"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "pingback",
+    "href": "https://www.psypost.org/xmlrpc.php"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "theme-color",
+    "content": "#093969"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "msapplication-navbutton-color",
+    "content": "#093969"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "apple-mobile-web-app-status-bar-style",
+    "content": "#093969"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "robots",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   "text": ""
+  },
+  {
+   "tag": "script",
+   "src": "https://cdn.by.wonderpush.com/sdk/1.1.48.0/wonderpush.min.js"
+  },
+  {
+   "tag": "script",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-NKQFQKQB"
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "style",
+   "src": null
+  },
+  {
+   "tag": "noscript",
+   "attrs": {
+    "id": "aonoscrcss"
+   },
+   "text": ""
+  },
+  {
+   "tag": "title",
+   "attrs": {},
+   "text": "PsyPost - Psychology News - Reporting the latest scientific research on behavior, cognition and society"
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "description",
+    "content": "Reporting the latest scientific research on behavior, cognition and society"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "canonical",
+    "href": "https://www.psypost.org/"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "next",
+    "href": "https://www.psypost.org/page/2/"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:type",
+    "content": "website"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:title",
+    "content": "PsyPost - Psychology News"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:description",
+    "content": "Reporting the latest scientific research on behavior, cognition and society"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:url",
+    "content": "https://www.psypost.org/"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:site_name",
+    "content": "PsyPost - Psychology News"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:image",
+    "content": "https://www.psypost.org/wp-content/uploads/2018/06/brain-1.jpg"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:image:width",
+    "content": "702"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:image:height",
+    "content": "459"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "property": "og:image:type",
+    "content": "image/jpeg"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "twitter:site",
+    "content": "@PsyPost"
+   },
+   "text": ""
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "google-site-verification",
+    "content": "googlea8a83cd204b20a35"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "me",
+    "href": "https://mstdn.social/@PsyPost"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "dns-prefetch",
+    "href": "//scripts.mediavine.com"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "dns-prefetch",
+    "href": "//www.googletagmanager.com"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "href": "https://sp-ao.shortpixel.ai",
+    "rel": "preconnect"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "alternate",
+    "type": "application/rss+xml",
+    "title": "PsyPost - Psychology News » Feed",
+    "href": "https://www.psypost.org/feed/"
+   },
+   "text": ""
+  },
+  {
+   "tag": "style",
+   "src": null
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_58042334bf5cf05768977976cffadaf4.css?ver=20261123192208' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "formidable-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_58042334bf5cf05768977976cffadaf4.css?ver=20261123192208",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "style",
+   "src": null
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_375f62f3baf54a72b884aaf445840f16.css?ver=12.0.1' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-video-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_375f62f3baf54a72b884aaf445840f16.css?ver=12.0.1",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_7bd2066b5d11084b18a3e18826d4b37c.css?ver=3.9.3' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "pmpro_frontend_base-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_7bd2066b5d11084b18a3e18826d4b37c.css?ver=3.9.3",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_60b31f4616952cd3f42edd906f6346a9.css?ver=3.9.3' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "pmpro_frontend_variation_1-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_60b31f4616952cd3f42edd906f6346a9.css?ver=3.9.3",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_c25b69cb3f0d53bcb3de2b241d8d7251.css?ver=7.1.5' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "pmpro-advanced-levels-styles-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_c25b69cb3f0d53bcb3de2b241d8d7251.css?ver=7.1.5",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/themes/jnews/assets/fonts/font-awesome/font-awesome.min.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "font-awesome-css",
+    "href": "https://www.psypost.org/wp-content/themes/jnews/assets/fonts/font-awesome/font-awesome.min.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_95b7c0c10ee3c3b68d482a88097ee408.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-icon-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_95b7c0c10ee3c3b68d482a88097ee408.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_12a16764b37af16dfeabf241b5377b08.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jscrollpane-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_12a16764b37af16dfeabf241b5377b08.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_0550db76798d263a7b9aa9b81eeb88a9.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "oknav-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_0550db76798d263a7b9aa9b81eeb88a9.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_07e974ae7070c78922b1571d028ab5a3.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "magnific-popup-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_07e974ae7070c78922b1571d028ab5a3.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_0cdf3372f41ed035a7bc2dc276a43821.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "chosen-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_0cdf3372f41ed035a7bc2dc276a43821.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_cd8ed13f2b2d914ba8314c8ca7aa8fd1.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-main-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_cd8ed13f2b2d914ba8314c8ca7aa8fd1.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_7ba059747ce86a2a7cd71aa96eb4ba8f.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-responsive-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_7ba059747ce86a2a7cd71aa96eb4ba8f.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_3bc12adc7cf1f520bfef2810d683d2c0.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-pb-temp-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_3bc12adc7cf1f520bfef2810d683d2c0.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/themes/jnews/style.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-style-css",
+    "href": "https://www.psypost.org/wp-content/themes/jnews/style.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_0000c03b2b541aebafe3e3683e51417b.css?ver=12.0.12' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-darkmode-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_0000c03b2b541aebafe3e3683e51417b.css?ver=12.0.12",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_1d0ce6bf48c0569e060acec3bc59da66.css?ver=12.0.1' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-video-darkmode-css",
+    "href": "https://www.psypost.org/wp-content/cache/autoptimize/css/autoptimize_single_1d0ce6bf48c0569e060acec3bc59da66.css?ver=12.0.1",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "script",
+   "src": "https://scripts.mediavine.com/tags/psypost-1.js?ver=7.1.5"
+  },
+  {
+   "tag": "script",
+   "src": "https://www.googletagmanager.com/gtag/js?id=G-415ND9R6F5"
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "script",
+   "src": "https://www.psypost.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+  },
+  {
+   "tag": "script",
+   "src": "https://www.psypost.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "generator",
+    "content": "Site Kit by Google 1.193.0"
+   },
+   "text": ""
+  },
+  {
+   "tag": "style",
+   "src": null
+  },
+  {
+   "tag": "style",
+   "src": null
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "google-adsense-platform-account",
+    "content": "ca-host-pub-2644536267352236"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "google-adsense-platform-domain",
+    "content": "sitekit.withgoogle.com"
+   },
+   "text": ""
+  },
+  {
+   "tag": "script",
+   "src": "https://cdn.by.wonderpush.com/sdk/1.1/wonderpush-loader.min.js"
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "icon",
+    "href": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_32,h_32/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-32x32.png",
+    "sizes": "32x32"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "icon",
+    "href": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_192,h_192/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-192x192.png",
+    "sizes": "192x192"
+   },
+   "text": ""
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "apple-touch-icon",
+    "href": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_180,h_180/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-180x180.png"
+   },
+   "text": ""
+  },
+  {
+   "tag": "meta",
+   "attrs": {
+    "name": "msapplication-TileImage",
+    "content": "https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-270x270.png"
+   },
+   "text": ""
+  },
+  {
+   "tag": "script",
+   "src": null
+  },
+  {
+   "tag": "style",
+   "src": null
+  },
+  {
+   "tag": "noscript",
+   "attrs": {},
+   "text": "<link rel='stylesheet' href='https://www.psypost.org/wp-content/uploads/jnews/scheme.css?ver=1793993777' media='all' />"
+  },
+  {
+   "tag": "link",
+   "attrs": {
+    "rel": "stylesheet",
+    "id": "jnews-scheme-css",
+    "href": "https://www.psypost.org/wp-content/uploads/jnews/scheme.css?ver=1793993777",
+    "media": "all",
+    "onload": "this.onload=null;this.media='all';"
+   },
+   "text": ""
+  },
+  {
+   "tag": "style",
+   "src": null
+  },
+  {
+   "tag": "style",
+   "src": null
+  }
+ ],
+ "nav": [
+  {
+   "text": "Mental Health",
+   "href": "https://www.psypost.org/exclusive/mentalhealth/",
+   "aria": null,
+   "liClass": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav",
+   "aClass": "",
+   "hasSub": false
+  },
+  {
+   "text": "Social Psychology",
+   "href": "https://www.psypost.org/exclusive/social/",
+   "aria": null,
+   "liClass": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav",
+   "aClass": "",
+   "hasSub": false
+  },
+  {
+   "text": "Cognitive Science",
+   "href": "https://www.psypost.org/exclusive/cognition/",
+   "aria": null,
+   "liClass": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgnav",
+   "aClass": "",
+   "hasSub": false
+  },
+  {
+   "text": "Neuroscience",
+   "href": "https://www.psypost.org/exclusive/neuroimaging/",
+   "aria": null,
+   "liClass": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-222259 bgnav",
+   "aClass": "",
+   "hasSub": false
+  },
+  {
+   "text": "About",
+   "href": "https://www.psypost.org/about/",
+   "aria": null,
+   "liClass": "menu-item menu-item-type-post_type menu-item-object-page menu-item-222839 bgnav",
+   "aClass": "",
+   "hasSub": false
+  }
+ ],
+ "headerButtons": [
+  {
+   "text": "Join",
+   "href": "https://www.psypost.org/membership-account/membership-levels/",
+   "target": "_blank",
+   "rel": "nofollow",
+   "html": "<a href=\"https://www.psypost.org/membership-account/membership-levels/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-plus-square\"></i>\n\t\t\tJoin\t\t</a>",
+   "parentClass": "jeg_nav_item jeg_button_1"
+  },
+  {
+   "text": "My Account",
+   "href": "https://www.psypost.org/membership-account/",
+   "target": "_blank",
+   "rel": "nofollow",
+   "html": "<a href=\"https://www.psypost.org/membership-account/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-user\"></i>\n\t\t\tMy Account\t\t</a>",
+   "parentClass": "jeg_nav_item jeg_button_2"
+  }
+ ],
+ "logo": {
+  "text": "PsyPost",
+  "href": "https://www.psypost.org/",
+  "aria": "Visit Homepage",
+  "html": "<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\" style=\"padding: 0 0 0 0;\">\n\t\t\t\tPsyPost\t\t\t</a>"
+ },
+ "searchToggle": {
+  "html": "<a href=\"#\" class=\"jeg_search_toggle\" aria-label=\"Search Button\"><i class=\"fa fa-search\"></i></a>",
+  "aria": "Search Button"
+ },
+ "searchForm": {
+  "html": "<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>",
+  "action": "https://www.psypost.org/",
+  "method": "get"
+ },
+ "about": "\n\t\t\t\t\t\t\t\t\t            <p>PsyPost is a psychology and neuroscience news website dedicated to reporting the latest research on human behavior, cognition, and society. (<a href=\"https://www.psypost.org/about/\">READ MORE...</a>)</p>\n\n\t\t\t        ",
+ "footerColumns": [
+  {
+   "cls": "col-md-4 footer_column",
+   "html": "<div class=\"footer_widget widget_jnews_about\" id=\"jnews_about-2\">        <div class=\"jeg_about \">\n\t\t\t\t\t\t\t\t\t            <p>PsyPost is a psychology and neuroscience news website dedicated to reporting the latest research on human behavior, cognition, and society. (<a href=\"https://www.psypost.org/about/\">READ MORE...</a>)</p>\n\n\t\t\t        </div>\n\t\t</div>"
+  },
+  {
+   "cls": "col-md-4 footer_column",
+   "html": "<div class=\"footer_widget widget_nav_menu\" id=\"nav_menu-3\"><div class=\"menu-footer-categories-container\"><ul id=\"menu-footer-categories\" class=\"menu\"><li id=\"menu-item-230826\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230826\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-230820\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230820\"><a href=\"https://www.psypost.org/exclusive/neuroimaging/\">Neuroimaging</a></li>\n<li id=\"menu-item-230821\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230821\"><a href=\"https://www.psypost.org/exclusive/personality-psychology/\">Personality Psychology</a></li>\n<li id=\"menu-item-230823\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230823\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-230824\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230824\"><a href=\"https://www.psypost.org/exclusive/artificial-intelligence/\">Artificial Intelligence</a></li>\n<li id=\"menu-item-230825\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230825\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science</a></li>\n<li id=\"menu-item-230822\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230822\"><a href=\"https://www.psypost.org/exclusive/drugs/\">Psychopharmacology</a></li>\n</ul></div></div>"
+  },
+  {
+   "cls": "col-md-4 footer_column",
+   "html": "<div class=\"footer_widget widget_nav_menu\" id=\"nav_menu-4\"><div class=\"menu-footer-container\"><ul id=\"menu-footer\" class=\"menu\"><li id=\"menu-item-60437\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-60437\"><a href=\"https://www.psypost.org/contact-us/\">Contact us</a></li>\n<li id=\"menu-item-230819\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-230819\"><a href=\"https://www.psypost.org/disclaimer/\">Disclaimer</a></li>\n<li id=\"menu-item-60388\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-60388\"><a href=\"https://www.psypost.org/privacy-policy/\">Privacy policy</a></li>\n<li id=\"menu-item-168134\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-168134\"><a href=\"https://www.psypost.org/terms-and-conditions/\">Terms and conditions</a></li>\n<li id=\"menu-item-236204\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-236204\"><a href=\"https://www.psypost.org/about/frequently-asked-questions/\">FAQ</a></li>\n<li id=\"menu-item-236484\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-236484\"><a href=\"https://jobs.psypost.org\">Jobs</a></li>\n</ul></div></div>"
+  }
+ ],
+ "footerSecondary": "<!-- secondary footer right -->\n\n                    <div class=\"footer_right\">\n\n                        \n                        \n                                                    <p class=\"copyright\"> (c) PsyPost Media Inc </p>\n                        \n                    </div>\n\n                    <!-- secondary footer left -->\n\n                    \t\t\t<div class=\"jeg_social_icon_block socials_widget nobg\">\n\t\t\t\t<a href=\"https://www.facebook.com/PsyPost/\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Facebook\" class=\"jeg_facebook\"><i class=\"fa fa-facebook\"></i> </a><a href=\"https://twitter.com/PsyPost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Twitter\" class=\"jeg_twitter\"><i class=\"fa fa-twitter\"><span class=\"jeg-icon icon-twitter\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 512 512\"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d=\"M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z\"></path></svg></span></i> </a><a href=\"https://www.linkedin.com/company/psypost/\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on LinkedIn\" class=\"jeg_linkedin\"><i class=\"fa fa-linkedin\"></i> </a><a href=\"https://instagram.com/psypost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Instagram\" class=\"jeg_instagram\"><i class=\"fa fa-instagram\"></i> </a><a href=\"https://www.psypost.org/feed\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on RSS\" class=\"jeg_rss\"><i class=\"fa fa-rss\"></i> </a><a href=\"https://www.youtube.com/channel/UCV5KKRYpertUH3kf6muXOyA\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Youtube\" class=\"jeg_youtube\"><i class=\"fa fa-youtube-play\"></i> </a><a href=\"https://www.threads.net/@psypost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Threads\" class=\"jeg_threads\"><span class=\"jeg-icon icon-threads\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 448 512\"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d=\"M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z\"></path></svg></span> </a><a href=\"https://bsky.app/profile/psypost.bsky.social\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Bluesky\" class=\"jeg_bluesky\"><span class=\"jeg-icon icon-bluesky\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 512 512\"><!--!Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d=\"M111.8 62.2C170.2 105.9 233 194.7 256 242.4c23-47.6 85.8-136.4 144.2-180.2c42.1-31.6 110.3-56 110.3 21.8c0 15.5-8.9 130.5-14.1 149.2C478.2 298 412 314.6 353.1 304.5c102.9 17.5 129.1 75.5 72.5 133.5c-107.4 110.2-154.3-27.6-166.3-62.9l0 0c-1.7-4.9-2.6-7.8-3.3-7.8s-1.6 3-3.3 7.8l0 0c-12 35.3-59 173.1-166.3 62.9c-56.5-58-30.4-116 72.5-133.5C100 314.6 33.8 298 15.7 233.1C10.4 214.4 1.5 99.4 1.5 83.9c0-77.8 68.2-53.4 110.3-21.8z\"></path></svg></span> </a>\t\t\t</div>",
+ "footerSocials": [
+  {
+   "cls": "jeg_facebook",
+   "href": "https://www.facebook.com/PsyPost/",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on Facebook"
+  },
+  {
+   "cls": "jeg_twitter",
+   "href": "https://twitter.com/PsyPost",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on Twitter"
+  },
+  {
+   "cls": "jeg_linkedin",
+   "href": "https://www.linkedin.com/company/psypost/",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on LinkedIn"
+  },
+  {
+   "cls": "jeg_instagram",
+   "href": "https://instagram.com/psypost",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on Instagram"
+  },
+  {
+   "cls": "jeg_rss",
+   "href": "https://www.psypost.org/feed",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on RSS"
+  },
+  {
+   "cls": "jeg_youtube",
+   "href": "https://www.youtube.com/channel/UCV5KKRYpertUH3kf6muXOyA",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on Youtube"
+  },
+  {
+   "cls": "jeg_threads",
+   "href": "https://www.threads.net/@psypost",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on Threads"
+  },
+  {
+   "cls": "jeg_bluesky",
+   "href": "https://bsky.app/profile/psypost.bsky.social",
+   "target": "_blank",
+   "rel": "external noopener nofollow",
+   "aria": "Find us on Bluesky"
+  }
+ ],
+ "mainMenuHtml": "<ul class=\"jeg_menu jeg_main_menu jeg_menu_style_1 sf-js-enabled sf-arrows\" data-animation=\"slide\" style=\"touch-action: pan-y;\"><li id=\"menu-item-64709\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-64710\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-64711\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science</a></li>\n<li id=\"menu-item-222259\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-222259 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/neuroimaging/\">Neuroscience</a></li>\n<li id=\"menu-item-222839\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-222839 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/about/\">About</a></li>\n</ul>",
+ "mobileToggleHtml": "<a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>",
+ "mobileSearchHtml": "<div class=\"jeg_nav_item jeg_search_wrapper jeg_search_popup_expand\">\n    <a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>\n\t<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div>"
+}

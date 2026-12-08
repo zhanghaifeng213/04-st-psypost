@@ -1,0 +1,251 @@
+{
+ "icons": [
+  {
+   "class": "fa fa-search",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "14px",
+   "rect": {
+    "x": 1048,
+    "y": 13,
+    "w": 13,
+    "h": 14
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-plus-square",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "14px",
+   "rect": {
+    "x": 1096,
+    "y": 12,
+    "w": 13,
+    "h": 14
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-user",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "14px",
+   "rect": {
+    "x": 1186,
+    "y": 12,
+    "w": 11,
+    "h": 14
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-bars",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "22px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "hasSvg": false,
+   "visible": false
+  },
+  {
+   "class": "fa fa-clock-o",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "11px",
+   "rect": {
+    "x": 185,
+    "y": 391,
+    "w": 9,
+    "h": 11
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-facebook",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "16px",
+   "rect": {
+    "x": 150,
+    "y": 2518,
+    "w": 9,
+    "h": 27
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-twitter",
+   "beforeContent": "none",
+   "fontFamily": "FontAwesome",
+   "fontSize": "16px",
+   "rect": {
+    "x": 179,
+    "y": 2518,
+    "w": 16,
+    "h": 27
+   },
+   "hasSvg": true,
+   "visible": true
+  },
+  {
+   "class": "jeg-icon icon-twitter",
+   "beforeContent": "none",
+   "fontFamily": "FontAwesome",
+   "fontSize": "16px",
+   "rect": {
+    "x": 179,
+    "y": 2518,
+    "w": 16,
+    "h": 27
+   },
+   "hasSvg": true,
+   "visible": true
+  },
+  {
+   "class": "fa fa-linkedin",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "16px",
+   "rect": {
+    "x": 215,
+    "y": 2518,
+    "w": 14,
+    "h": 27
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-instagram",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "16px",
+   "rect": {
+    "x": 249,
+    "y": 2518,
+    "w": 14,
+    "h": 27
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-rss",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "16px",
+   "rect": {
+    "x": 283,
+    "y": 2518,
+    "w": 13,
+    "h": 27
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "fa fa-youtube-play",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "16px",
+   "rect": {
+    "x": 315,
+    "y": 2518,
+    "w": 16,
+    "h": 27
+   },
+   "hasSvg": false,
+   "visible": true
+  },
+  {
+   "class": "jeg-icon icon-threads",
+   "beforeContent": "none",
+   "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+   "fontSize": "13px",
+   "rect": {
+    "x": 351,
+    "y": 2521,
+    "w": 14,
+    "h": 23
+   },
+   "hasSvg": true,
+   "visible": true
+  },
+  {
+   "class": "jeg-icon icon-bluesky",
+   "beforeContent": "none",
+   "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+   "fontSize": "13px",
+   "rect": {
+    "x": 385,
+    "y": 2521,
+    "w": 16,
+    "h": 23
+   },
+   "hasSvg": true,
+   "visible": true
+  },
+  {
+   "class": "fa fa-lock",
+   "beforeContent": "\"\"",
+   "fontFamily": "FontAwesome",
+   "fontSize": "13px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "hasSvg": false,
+   "visible": false
+  },
+  {
+   "class": "jegicon-cross",
+   "beforeContent": "\"d\"",
+   "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+   "fontSize": "20px",
+   "rect": {
+    "x": 1384,
+    "y": 42,
+    "w": 22,
+    "h": 20
+   },
+   "hasSvg": false,
+   "visible": true
+  }
+ ],
+ "fontFaces": [
+  {
+   "family": "FontAwesome",
+   "src": "url(\"/wp-content/themes/jnews/assets/fonts/font-awesome/fonts/fontawesome-webfont.woff2?v=4.7.0\") format(\"woff2\"), url(\"/wp-content/themes/jnews/assets/fonts/font-awesome/fonts/fontawesome-webfont.woff?v=4.7.0\") format(\"woff\"), url(\"/wp-content/themes/jnews/assets/fonts/font-awesome/fonts/fontawesome-webfont.ttf?v=4.7.0\") format(\"truetype\")",
+   "weight": "400"
+  },
+  {
+   "family": "jegicon",
+   "src": "url(\"https://www.psypost.org/wp-content/themes/jnews/assets/fonts/jegicon/fonts/jegicon.woff\") format(\"woff\"), url(\"https://www.psypost.org/wp-content/themes/jnews/assets/fonts/jegicon/fonts/jegicon.ttf\") format(\"truetype\")",
+   "weight": "400"
+  },
+  {
+   "family": "FontAwesome",
+   "src": "url(\"fonts/fontawesome-webfont.woff2?v=4.7.0\") format(\"woff2\"), url(\"fonts/fontawesome-webfont.woff?v=4.7.0\") format(\"woff\"), url(\"fonts/fontawesome-webfont.ttf?v=4.7.0\") format(\"truetype\")",
+   "weight": "normal"
+  },
+  {
+   "family": "jegicon",
+   "src": "url(\"//www.psypost.org/wp-content/themes/jnews/assets/fonts/jegicon/fonts/jegicon.woff\") format(\"woff\"), url(\"//www.psypost.org/wp-content/themes/jnews/assets/fonts/jegicon/fonts/jegicon.ttf\") format(\"truetype\")",
+   "weight": "400"
+  }
+ ],
+ "rules": {}
+}

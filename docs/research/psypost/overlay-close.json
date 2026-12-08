@@ -1,0 +1,256 @@
+{
+ "hits": [
+  {
+   "x": 360,
+   "y": 400,
+   "el": "DIV.jeg_bg_overlay",
+   "chain": [
+    {
+     "tag": "div",
+     "cls": "jeg_bg_overlay",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "linear-gradient(rgb(0, 0, 0), rgb(67, 67, 67))",
+     "opacity": "0.85",
+     "position": "fixed",
+     "zIndex": "9998",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "normal",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "body",
+     "cls": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal jeg_show_menu",
+     "bg": "rgb(255, 255, 255)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "html",
+     "cls": "js js no-applicationcache geolocation history postmessage svg websockets localstorage sessionstorage no-websqldatabase webworkers hashchange audio canvas canvastext video webgl cssgradients multiplebgs opacity rgba inlinesvg hsla supports svgclippaths smil fontface generatedcontent textshadow cssanimations backgroundsize borderimage borderradius csscolumns csscolumns-width csscolumns-span csscolumns-fill csscolumns-gap csscolumns-rule csscolumns-rulecolor csscolumns-rulestyle csscolumns-rulewidth csscolumns-breakbefore csscolumns-breakafter csscolumns-breakinside boxshadow flexbox cssreflections csstransforms csstransforms3d csstransitions indexeddb",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    }
+   ]
+  },
+  {
+   "x": 360,
+   "y": 100,
+   "el": "DIV.jeg_bg_overlay",
+   "chain": [
+    {
+     "tag": "div",
+     "cls": "jeg_bg_overlay",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "linear-gradient(rgb(0, 0, 0), rgb(67, 67, 67))",
+     "opacity": "0.85",
+     "position": "fixed",
+     "zIndex": "9998",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "normal",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "body",
+     "cls": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal jeg_show_menu",
+     "bg": "rgb(255, 255, 255)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "html",
+     "cls": "js js no-applicationcache geolocation history postmessage svg websockets localstorage sessionstorage no-websqldatabase webworkers hashchange audio canvas canvastext video webgl cssgradients multiplebgs opacity rgba inlinesvg hsla supports svgclippaths smil fontface generatedcontent textshadow cssanimations backgroundsize borderimage borderradius csscolumns csscolumns-width csscolumns-span csscolumns-fill csscolumns-gap csscolumns-rule csscolumns-rulecolor csscolumns-rulestyle csscolumns-rulewidth csscolumns-breakbefore csscolumns-breakafter csscolumns-breakinside boxshadow flexbox cssreflections csstransforms csstransforms3d csstransitions indexeddb",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    }
+   ]
+  },
+  {
+   "x": 200,
+   "y": 700,
+   "el": "DIV.item_main",
+   "chain": [
+    {
+     "tag": "div",
+     "cls": "item_main",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "nav_wrap",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "relative",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "jeg_mobile_wrapper",
+     "bg": "rgb(255, 255, 255)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "fixed",
+     "zIndex": "9999",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "normal",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "body",
+     "cls": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal jeg_show_menu",
+     "bg": "rgb(255, 255, 255)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    },
+    {
+     "tag": "html",
+     "cls": "js js no-applicationcache geolocation history postmessage svg websockets localstorage sessionstorage no-websqldatabase webworkers hashchange audio canvas canvastext video webgl cssgradients multiplebgs opacity rgba inlinesvg hsla supports svgclippaths smil fontface generatedcontent textshadow cssanimations backgroundsize borderimage borderradius csscolumns csscolumns-width csscolumns-span csscolumns-fill csscolumns-gap csscolumns-rule csscolumns-rulecolor csscolumns-rulestyle csscolumns-rulewidth csscolumns-breakbefore csscolumns-breakafter csscolumns-breakinside boxshadow flexbox cssreflections csstransforms csstransforms3d csstransitions indexeddb",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImage": "none",
+     "opacity": "1",
+     "position": "static",
+     "zIndex": "auto",
+     "filter": "none",
+     "backdropFilter": "none"
+    }
+   ]
+  }
+ ],
+ "overlay": {
+  "cls": "jeg_bg_overlay",
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "linear-gradient(rgb(0, 0, 0), rgb(67, 67, 67))",
+  "opacity": "0.85",
+  "display": "block",
+  "visibility": "visible",
+  "zIndex": "9998",
+  "transition": "0.4s cubic-bezier(0.22, 0.61, 0.36, 1) 0.1s",
+  "before": {
+   "content": "none",
+   "bg": "rgba(0, 0, 0, 0)",
+   "opacity": "1",
+   "position": "static",
+   "inset": [
+    "auto",
+    "auto",
+    "auto",
+    "auto"
+   ]
+  },
+  "after": {
+   "content": "none",
+   "bg": "rgba(0, 0, 0, 0)",
+   "opacity": "1",
+   "position": "static",
+   "inset": [
+    "auto",
+    "auto",
+    "auto",
+    "auto"
+   ]
+  }
+ },
+ "allOverlays": [
+  {
+   "tag": "div",
+   "cls": "jeg_bg_overlay",
+   "bg": "rgba(0, 0, 0, 0)",
+   "opacity": "0.85",
+   "z": "9998",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 812
+   }
+  }
+ ],
+ "close": {
+  "html": "<a href=\"#\" class=\"jeg_menu_close\"><i class=\"jegicon-cross\"></i></a>",
+  "rect": {
+   "x": 344,
+   "y": 15,
+   "w": 16,
+   "h": 27
+  },
+  "padding": "0px",
+  "fontSize": "16px",
+  "color": "rgb(255, 255, 255)",
+  "opacity": "0.75",
+  "visibility": "visible",
+  "iBefore": {
+   "content": "\"d\"",
+   "fontFamily": "jegicon",
+   "fontSize": "16px",
+   "color": "rgb(255, 255, 255)"
+  },
+  "iFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif"
+ },
+ "bodyClass": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal jeg_show_menu",
+ "wrapperRect": {
+  "x": 0,
+  "y": 0,
+  "w": 320,
+  "h": 812
+ }
+}

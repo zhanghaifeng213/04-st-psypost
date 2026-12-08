@@ -1,0 +1,77 @@
+[
+ {
+  "url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img2-1-350x250.jpg",
+  "type": "image",
+  "method": "GET"
+ },
+ {
+  "url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/cuddle-350x250.jpg",
+  "type": "image",
+  "method": "GET"
+ },
+ {
+  "url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/06/happy-couple-laughing-350x250.jpg",
+  "type": "image",
+  "method": "GET"
+ },
+ {
+  "url": "https://cdn.by.wonderpush.com/config/webkeys/08b33cb18904144e028688907e5f4038e2e5ccafa753edd8abcdb05dc2c2cdcf?_=1796727543936",
+  "type": "fetch",
+  "method": "GET"
+ },
+ {
+  "url": "https://www.psypost.org/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.003530233674369221:1796726121:J_AMvYSSD_ht9msXwaJRoEa4bexpksnNm-L6izSc0I4/a66b42038f865f6d",
+  "type": "xhr",
+  "method": "POST"
+ },
+ {
+  "url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_32,h_32/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-32x32.png",
+  "type": "other",
+  "method": "GET"
+ },
+ {
+  "url": "https://www.psypost.org/?ajax-request=jnews",
+  "type": "xhr",
+  "method": "POST"
+ },
+ {
+  "url": "https://www.psypost.org/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.003530233674369221:1796726121:J_AMvYSSD_ht9msXwaJRoEa4bexpksnNm-L6izSc0I4/a66b42038f865f6d",
+  "type": "response",
+  "status": 200
+ },
+ {
+  "url": "https://www.psypost.org/",
+  "type": "other",
+  "method": "GET"
+ },
+ {
+  "url": "https://www.psypost.org/?ajax-request=jnews",
+  "type": "response",
+  "status": 403
+ },
+ {
+  "url": "https://cdn.by.wonderpush.com/config/webkeys/08b33cb18904144e028688907e5f4038e2e5ccafa753edd8abcdb05dc2c2cdcf?_=1796727543936",
+  "type": "response",
+  "status": 200
+ },
+ {
+  "url": "https://measurements-api.wonderpush.com/v1/events",
+  "type": "xhr",
+  "method": "POST"
+ },
+ {
+  "url": "https://measurements-api.wonderpush.com/v1/events",
+  "type": "response",
+  "status": 202
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-415ND9R6F5&gtm=45je6c41v893423848za200zd893423848xf1&_p=1796727538467&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&gdid=dNzg2MD&_eu=AEAAAAAC&_geo=1&_rdi=1&ae=a&cid=211879496.1796727541&frm=0&ngs=1&pscdl=denied&rcb=19&ul=zh-cn&_s=2&tag_exp=115938465~115938468~120213116~120385422~121049589~123785232~124324574~124324582~124334916&sid=1796727541&sct=1&seg=0&dl=https%3A%2F%2Fwww.psypost.org%2F&dt=PsyPost%20-%20Psychology%20News%20-%20Reporting%20the%20latest%20scientific%20research%20on%20behavior%2C%20cognition%20and%20society&_tu=CA&en=scroll&epn.percent_scrolled=90&_et=2575&tfd=11543",
+  "type": "fetch",
+  "method": "POST"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-415ND9R6F5&gtm=45je6c41v893423848za200zd893423848xf1&_p=1796727538467&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&gdid=dNzg2MD&_eu=AEAAAAAC&_geo=1&_rdi=1&ae=a&cid=211879496.1796727541&frm=0&ngs=1&pscdl=denied&rcb=19&ul=zh-cn&_s=2&tag_exp=115938465~115938468~120213116~120385422~121049589~123785232~124324574~124324582~124334916&sid=1796727541&sct=1&seg=0&dl=https%3A%2F%2Fwww.psypost.org%2F&dt=PsyPost%20-%20Psychology%20News%20-%20Reporting%20the%20latest%20scientific%20research%20on%20behavior%2C%20cognition%20and%20society&_tu=CA&en=scroll&epn.percent_scrolled=90&_et=2575&tfd=11543",
+  "type": "response",
+  "status": 204
+ }
+]

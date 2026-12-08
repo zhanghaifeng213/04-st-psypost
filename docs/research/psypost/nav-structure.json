@@ -1,0 +1,313 @@
+{
+ "leftHtml": "<div class=\"jeg_nav_col jeg_nav_left  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item jeg_logo jeg_desktop_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\" style=\"padding: 0 0 0 0;\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>\n                    </div>\n                </div>",
+ "centerHtml": "<div class=\"jeg_nav_col jeg_nav_center  jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_main_menu_wrapper\">\n<div class=\"jeg_mainmenu_wrap\"><ul class=\"jeg_menu jeg_main_menu jeg_menu_style_1 sf-js-enabled sf-arrows\" data-animation=\"slide\" style=\"touch-action: pan-y;\"><li id=\"menu-item-64709\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-64710\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-64711\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgn",
+ "rightHtml": "<div class=\"jeg_nav_col jeg_nav_right  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <!-- Search Icon -->\n<div class=\"jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand\">\n    <a href=\"#\" class=\"jeg_search_toggle\" aria-label=\"Search Button\"><i class=\"fa fa-search\"></i></a>\n    <form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Resul",
+ "leftChain": [
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_col jeg_nav_left  jeg_nav_normal",
+   "box": {
+    "x": 150,
+    "y": 4,
+    "w": 145.890625,
+    "h": 32,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 0 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "32px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "item_wrap jeg_nav_alignleft",
+   "box": {
+    "x": 150,
+    "y": 4,
+    "w": 145.890625,
+    "h": 32,
+    "display": "flex",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "flow-start",
+    "align": "center",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "32px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_item jeg_logo jeg_desktop_logo",
+   "box": {
+    "x": 150,
+    "y": 4,
+    "w": 117.890625,
+    "h": 32,
+    "display": "block",
+    "position": "relative",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px 28px 0px 0px",
+    "height": "32px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "site-title",
+   "box": {
+    "x": 150,
+    "y": 4,
+    "w": 117.890625,
+    "h": 32,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "32px"
+   }
+  }
+ ],
+ "centerChain": [
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_col jeg_nav_center  jeg_nav_grow",
+   "box": {
+    "x": 295.890625,
+    "y": -5.5,
+    "w": 751.78125,
+    "h": 51,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "1 1 0%",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "51px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "item_wrap jeg_nav_aligncenter",
+   "box": {
+    "x": 295.890625,
+    "y": -5.5,
+    "w": 751.78125,
+    "h": 51,
+    "display": "flex",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "center",
+    "align": "center",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "51px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_item jeg_main_menu_wrapper",
+   "box": {
+    "x": 362.65625,
+    "y": -5.5,
+    "w": 618.234375,
+    "h": 51,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "51px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "jeg_mainmenu_wrap",
+   "box": {
+    "x": 362.65625,
+    "y": -5.5,
+    "w": 618.234375,
+    "h": 0,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "0px"
+   }
+  }
+ ],
+ "rightChain": [
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_col jeg_nav_right  jeg_nav_normal",
+   "box": {
+    "x": 1047.671875,
+    "y": 0,
+    "w": 242.328125,
+    "h": 40,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 0 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "40px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "item_wrap jeg_nav_alignright",
+   "box": {
+    "x": 1047.671875,
+    "y": 0,
+    "w": 242.328125,
+    "h": 40,
+    "display": "flex",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "flow-end",
+    "align": "center",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "40px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand",
+   "box": {
+    "x": 1047.671875,
+    "y": 0,
+    "w": 26,
+    "h": 40,
+    "display": "block",
+    "position": "relative",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 1 auto",
+    "padding": "0px 12px 0px 0px",
+    "margin": "0px",
+    "height": "40px"
+   }
+  },
+  {
+   "tag": "A",
+   "cls": "jeg_search_toggle",
+   "box": {
+    "x": 1047.671875,
+    "y": 0,
+    "w": 13,
+    "h": 40,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 1 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "40px"
+   }
+  }
+ ],
+ "rowChildren": [
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_col jeg_nav_left  jeg_nav_normal",
+   "box": {
+    "x": 150,
+    "y": 4,
+    "w": 145.890625,
+    "h": 32,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 0 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "32px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_col jeg_nav_center  jeg_nav_grow",
+   "box": {
+    "x": 295.890625,
+    "y": -5.5,
+    "w": 751.78125,
+    "h": 51,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "1 1 0%",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "51px"
+   }
+  },
+  {
+   "tag": "DIV",
+   "cls": "jeg_nav_col jeg_nav_right  jeg_nav_normal",
+   "box": {
+    "x": 1047.671875,
+    "y": 0,
+    "w": 242.328125,
+    "h": 40,
+    "display": "block",
+    "position": "static",
+    "float": "none",
+    "clear": "none",
+    "justify": "normal",
+    "align": "normal",
+    "flex": "0 0 auto",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "40px"
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "before": {
+  "color": "rgb(117, 117, 117)",
+  "before": {
+   "content": "\"\"",
+   "position": "absolute",
+   "width": "0px",
+   "height": "2px",
+   "top": "29.5938px",
+   "left": "0px",
+   "right": "113.312px",
+   "bottom": "0px",
+   "backgroundColor": "rgb(4, 67, 137)",
+   "opacity": "0",
+   "transform": "none",
+   "transition": "0.3s ease-in-out"
+  },
+  "aRect": {
+   "x": 362.65625,
+   "y": 4.5,
+   "w": 113.3125,
+   "h": 31.59375
+  }
+ },
+ "after": {
+  "color": "rgb(117, 117, 117)",
+  "before": {
+   "content": "\"\"",
+   "position": "absolute",
+   "width": "84.9844px",
+   "height": "2px",
+   "top": "29.5938px",
+   "left": "0px",
+   "right": "28.3281px",
+   "bottom": "0px",
+   "backgroundColor": "rgb(4, 67, 137)",
+   "opacity": "1",
+   "transform": "none",
+   "transition": "0.3s ease-in-out"
+  },
+  "aRect": {
+   "x": 362.65625,
+   "y": 4.5,
+   "w": 113.3125,
+   "h": 31.59375
+  }
+ }
+}

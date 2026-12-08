@@ -1,0 +1,222 @@
+{
+ "chain": [
+  {
+   "tag": "div",
+   "cls": "jeg_posts jeg_load_more_flag",
+   "rect": {
+    "x": 42.5,
+    "y": 71,
+    "w": 970,
+    "h": 1833.69
+   },
+   "padding": "0px",
+   "margin": "0px -30px 0px 0px",
+   "display": "flex",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_posts_wrap",
+   "rect": {
+    "x": 42.5,
+    "y": 71,
+    "w": 940,
+    "h": 1833.69
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "relative",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_block_container",
+   "rect": {
+    "x": 42.5,
+    "y": 71,
+    "w": 940,
+    "h": 1833.69
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_postblock_11 jeg_postblock jeg_col_3o3",
+   "rect": {
+    "x": 42.5,
+    "y": 71,
+    "w": 940,
+    "h": 1833.69
+   },
+   "padding": "0px",
+   "margin": "0px 0px 20px",
+   "display": "block",
+   "position": "relative",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_module_hook jnews_module_236975_0_6b17ea8f358f0",
+   "rect": {
+    "x": 42.5,
+    "y": 71,
+    "w": 940,
+    "h": 1885.69
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jnews_index_content_wrapper",
+   "rect": {
+    "x": 42.5,
+    "y": 71,
+    "w": 940,
+    "h": 1885.69
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_main_content col-sm-12",
+   "rect": {
+    "x": 27.5,
+    "y": 71,
+    "w": 970,
+    "h": 1885.69
+   },
+   "padding": "0px 15px",
+   "margin": "0px",
+   "display": "block",
+   "position": "relative",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_cat_content row",
+   "rect": {
+    "x": 27.5,
+    "y": 71,
+    "w": 970,
+    "h": 1885.69
+   },
+   "padding": "0px",
+   "margin": "0px -15px",
+   "display": "block",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "container",
+   "rect": {
+    "x": 27.5,
+    "y": 71,
+    "w": 970,
+    "h": 1885.69
+   },
+   "padding": "0px 15px",
+   "margin": "0px 27.5px",
+   "display": "block",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_section",
+   "rect": {
+    "x": 0,
+    "y": 71,
+    "w": 1025,
+    "h": 1885.69
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_content",
+   "rect": {
+    "x": 0,
+    "y": 41,
+    "w": 1025,
+    "h": 1955.69
+   },
+   "padding": "30px 0px 40px",
+   "margin": "0px",
+   "display": "block",
+   "position": "static",
+   "background": "rgb(255, 255, 255)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_container",
+   "rect": {
+    "x": 0,
+    "y": 41,
+    "w": 1025,
+    "h": 1955.69
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "static",
+   "background": "rgb(255, 255, 255)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_main ",
+   "rect": {
+    "x": 0,
+    "y": 41,
+    "w": 1025,
+    "h": 1955.69
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "static",
+   "background": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "div",
+   "cls": "jeg_viewport",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 1025,
+    "h": 2417.08
+   },
+   "padding": "0px",
+   "margin": "0px",
+   "display": "block",
+   "position": "relative",
+   "background": "rgba(0, 0, 0, 0)"
+  }
+ ],
+ "loadmoreHtml": "\n\t\t\t\t\t\t<a href=\"#\" class=\"\" data-load=\"Load More\" data-loading=\"Loading...\"> Load More</a>\n\t\t\t\t\t",
+ "loadmoreOuter": "<div class=\"jeg_block_loadmore \">\n\t\t\t\t\t\t<a href=\"#\" class=\"\" data-load=\"Load More\" data-loading=\"Loading...\"> Load More</a>\n\t\t\t\t\t</div>",
+ "navHtml": "<div class=\"jeg_block_navigation\">\n\t\t\t\t\t<div class=\"jeg_block_loadmore \">\n\t\t\t\t\t\t<a href=\"#\" class=\"\" data-load=\"Load More\" data-loading=\"Loading...\"> Load More</a>\n\t\t\t\t\t</div>\n\t\t\t\t</div>",
+ "cardHtml": "<article class=\"jeg_post jeg_pl_md_card format-standard\">\n                    <div class=\"jeg_inner_post\">\n                        <div class=\"jeg_thumb\">\n                            \n                            <a href=\"https://www.psypost.org/researchers-put-sexual-fantasies-about-others-to-the-test-and-uncovered-an-unexpected-real-world-effect/\" aria-label=\"Read article: Researchers put sexual fantasies about others to the test and uncovered an unexpected real-world effect\"><div class=\"thumbnail-container animate-lazy  size-715 \"><img width=\"350\" height=\"250\" src=\"https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/sexy-woman-thinking-350x250.jpg\" class=\"wp-post-image lazyautosizes lazyloaded\" alt=\"Your brain not only consolidates memories when you sleep, but also during wakeful rest\" decoding=\"async\" data-src=\"https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/sexy-woman-thinking-350x250.jpg\" data-sizes=\"auto\" data-expand=\"700\" sizes=\"293px\"></div></a>\n                        </div>\n                        <div class=\"jeg_postblock_content\">\n                            <div class=\"jeg_post_category\">\n                                <span>\n                                    <a href=\"https://www.psypost.org/exclusive/relationships-sex",
+ "titleFont": "16px",
+ "metaFont": "11px",
+ "postMargin": "0px 0px 30px",
+ "contentPadding": "12px 20px 15px"
+}

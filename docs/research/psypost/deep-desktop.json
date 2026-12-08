@@ -1,0 +1,3640 @@
+{
+ "sectionTree": {
+  "tag": "div",
+  "class": "jeg_section",
+  "rect": {
+   "x": 0,
+   "y": 71,
+   "w": 1440,
+   "h": 2059.27
+  },
+  "children": [
+   {
+    "tag": "div",
+    "class": "container",
+    "rect": {
+     "x": 135,
+     "y": 71,
+     "w": 1170,
+     "h": 2059.27
+    },
+    "children": [
+     {
+      "tag": "div",
+      "class": "jeg_cat_content row",
+      "rect": {
+       "x": 135,
+       "y": 71,
+       "w": 1170,
+       "h": 2059.27
+      },
+      "children": [
+       {
+        "tag": "div",
+        "class": "jeg_main_content col-sm-12",
+        "rect": {
+         "x": 135,
+         "y": 71,
+         "w": 1170,
+         "h": 2059.27
+        },
+        "children": [
+         {
+          "tag": "div",
+          "class": "jnews_index_content_wrapper",
+          "rect": {
+           "x": 150,
+           "y": 71,
+           "w": 1140,
+           "h": 2059.27
+          },
+          "children": [
+           {
+            "tag": "div",
+            "class": "jeg_module_hook jnews_module_236924_0_6b179fea712bd",
+            "rect": {
+             "x": 150,
+             "y": 71,
+             "w": 1140,
+             "h": 2059.27
+            },
+            "children": [
+             {
+              "tag": "div",
+              "class": "jeg_postblock_11 jeg_postblock jeg_col_3o3",
+              "rect": {
+               "x": 150,
+               "y": 71,
+               "w": 1140,
+               "h": 2007.27
+              },
+              "children": [
+               {
+                "tag": "div",
+                "class": "jeg_block_container",
+                "rect": {
+                 "x": 150,
+                 "y": 71,
+                 "w": 1140,
+                 "h": 2007.27
+                },
+                "children": [
+                 {
+                  "tag": "div",
+                  "class": "jeg_posts_wrap",
+                  "rect": {
+                   "x": 150,
+                   "y": 71,
+                   "w": 1140,
+                   "h": 2007.27
+                  },
+                  "children": [
+                   {
+                    "tag": "div",
+                    "class": "jeg_posts jeg_load_more_flag",
+                    "rect": {
+                     "x": 150,
+                     "y": 71,
+                     "w": 1170,
+                     "h": 2007.27
+                    },
+                    "children": [
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 150,
+                       "y": 71,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 150,
+                         "y": 71,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 150,
+                           "y": 71,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 150,
+                             "y": 71,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 150,
+                               "y": 71,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 165,
+                           "y": 278.39,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 185,
+                             "y": 288.39,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 185,
+                               "y": 289.39,
+                               "w": 165.88,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 185,
+                             "y": 317.39,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 185,
+                               "y": 319.39,
+                               "w": 256.39,
+                               "h": 60.19
+                              },
+                              "ownText": "Women perceive rivals as more flirtatious after smelling compound found in male sweat, study finds",
+                              "href": "https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 185,
+                             "y": 387.17,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 185,
+                               "y": 387.17,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 540,
+                       "y": 71,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 540,
+                         "y": 71,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 540,
+                           "y": 71,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 540,
+                             "y": 71,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/does-politics-weaken-solidarity-between-people-of-color-a-study-of-5813-people-offers-an-unexpected-answer/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 540,
+                               "y": 71,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 555,
+                           "y": 278.39,
+                           "w": 330,
+                           "h": 164.06
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 575,
+                             "y": 288.39,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 575,
+                               "y": 289.39,
+                               "w": 161.77,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 575,
+                             "y": 317.39,
+                             "w": 290,
+                             "h": 86.38
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 575,
+                               "y": 319.39,
+                               "w": 263.19,
+                               "h": 81.78
+                              },
+                              "ownText": "Does politics weaken solidarity between people of color? A study of 5,813 people offers an unexpected answer",
+                              "href": "https://www.psypost.org/does-politics-weaken-solidarity-between-people-of-color-a-study-of-5813-people-offers-an-unexpected-answer/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 575,
+                             "y": 408.77,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 575,
+                               "y": 408.77,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 930,
+                       "y": 71,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 930,
+                         "y": 71,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 930,
+                           "y": 71,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 930,
+                             "y": 71,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/psychology-says-parents-who-prize-strict-obedience-tend-to-have-young-kids-who-struggle-more-to-figure-out-what-others-think-and-feel/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 930,
+                               "y": 71,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 945,
+                           "y": 278.39,
+                           "w": 330,
+                           "h": 164.06
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 965,
+                             "y": 288.39,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 965,
+                               "y": 289.39,
+                               "w": 138.78,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 965,
+                             "y": 317.39,
+                             "w": 290,
+                             "h": 86.38
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 965,
+                               "y": 319.39,
+                               "w": 265.83,
+                               "h": 81.78
+                              },
+                              "ownText": "Psychology says parents who prize strict obedience tend to have young kids who struggle more to figure out what others think and feel",
+                              "href": "https://www.psypost.org/psychology-says-parents-who-prize-strict-obedience-tend-to-have-young-kids-who-struggle-more-to-figure-out-what-others-think-and-feel/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 965,
+                             "y": 408.77,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 965,
+                               "y": 408.77,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 150,
+                       "y": 472.45,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 150,
+                         "y": 472.45,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 150,
+                           "y": 472.45,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 150,
+                             "y": 472.45,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/aggressive-people-tend-to-have-lower-self-esteem-but-new-research-challenges-what-causes-what/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 150,
+                               "y": 472.45,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 165,
+                           "y": 679.84,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 185,
+                             "y": 689.84,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 185,
+                               "y": 690.84,
+                               "w": 156.91,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 185,
+                             "y": 718.84,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 185,
+                               "y": 720.84,
+                               "w": 275.67,
+                               "h": 60.19
+                              },
+                              "ownText": "Aggressive people tend to have lower self-esteem, but new research challenges what causes what",
+                              "href": "https://www.psypost.org/aggressive-people-tend-to-have-lower-self-esteem-but-new-research-challenges-what-causes-what/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 185,
+                             "y": 788.63,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 185,
+                               "y": 788.63,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 540,
+                       "y": 472.45,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 540,
+                         "y": 472.45,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 540,
+                           "y": 472.45,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 540,
+                             "y": 472.45,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/jane-fonda-88-started-therapy-to-face-her-parenting-regrets-science-backs-her-up/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 540,
+                               "y": 472.45,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 555,
+                           "y": 679.84,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 575,
+                             "y": 689.84,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 575,
+                               "y": 690.84,
+                               "w": 138.78,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 575,
+                             "y": 718.84,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 575,
+                               "y": 720.84,
+                               "w": 283.63,
+                               "h": 60.19
+                              },
+                              "ownText": "Jane Fonda, 88, started therapy to face her parenting regrets. Science backs her up.",
+                              "href": "https://www.psypost.org/jane-fonda-88-started-therapy-to-face-her-parenting-regrets-science-backs-her-up/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 575,
+                             "y": 788.63,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 575,
+                               "y": 788.63,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 930,
+                       "y": 472.45,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 930,
+                         "y": 472.45,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 930,
+                           "y": 472.45,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 930,
+                             "y": 472.45,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/neuroscientists-spot-a-brain-inefficiency-in-heavy-short-video-users-that-regular-exercisers-seem-to-sidestep/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 930,
+                               "y": 472.45,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 945,
+                           "y": 679.84,
+                           "w": 330,
+                           "h": 164.06
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 965,
+                             "y": 689.84,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 965,
+                               "y": 690.84,
+                               "w": 87.41,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 965,
+                             "y": 718.84,
+                             "w": 290,
+                             "h": 86.38
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 965,
+                               "y": 720.84,
+                               "w": 282.73,
+                               "h": 81.78
+                              },
+                              "ownText": "Neuroscientists spot a brain inefficiency in heavy short-video users that regular exercisers seem to sidestep",
+                              "href": "https://www.psypost.org/neuroscientists-spot-a-brain-inefficiency-in-heavy-short-video-users-that-regular-exercisers-seem-to-sidestep/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 965,
+                             "y": 810.22,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 965,
+                               "y": 810.22,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 150,
+                       "y": 873.91,
+                       "w": 390,
+                       "h": 393.05
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 150,
+                         "y": 873.91,
+                         "w": 360,
+                         "h": 393.05
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 150,
+                           "y": 873.91,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 150,
+                             "y": 873.91,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 150,
+                               "y": 873.91,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 165,
+                           "y": 1081.3,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 185,
+                             "y": 1091.3,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 185,
+                               "y": 1092.3,
+                               "w": 112.47,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 185,
+                             "y": 1120.3,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 185,
+                               "y": 1122.3,
+                               "w": 288.95,
+                               "h": 60.19
+                              },
+                              "ownText": "New VR research finds a surprising link between arm movement and visual learning",
+                              "href": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 185,
+                             "y": 1190.08,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 185,
+                               "y": 1190.08,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 540,
+                       "y": 873.91,
+                       "w": 390,
+                       "h": 393.05
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 540,
+                         "y": 873.91,
+                         "w": 360,
+                         "h": 393.05
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 540,
+                           "y": 873.91,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 540,
+                             "y": 873.91,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/according-to-psychology-its-not-outgoing-people-whose-happiness-is-most-tied-to-close-friends-its-the-group-everyone-assumes-is-happiest-on-their-own/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 540,
+                               "y": 873.91,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 555,
+                           "y": 1081.3,
+                           "w": 330,
+                           "h": 185.66
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 575,
+                             "y": 1091.3,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 575,
+                               "y": 1092.3,
+                               "w": 138.78,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 575,
+                             "y": 1120.3,
+                             "w": 290,
+                             "h": 107.97
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 575,
+                               "y": 1122.3,
+                               "w": 270.13,
+                               "h": 103.38
+                              },
+                              "ownText": "According to psychology, it’s not outgoing people whose happiness is most tied to close friends — it’s the group everyone assumes is happies",
+                              "href": "https://www.psypost.org/according-to-psychology-its-not-outgoing-people-whose-happiness-is-most-tied-to-close-friends-its-the-group-everyone-assumes-is-happiest-on-their-own/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 575,
+                             "y": 1233.27,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 575,
+                               "y": 1233.27,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 930,
+                       "y": 873.91,
+                       "w": 390,
+                       "h": 393.05
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 930,
+                         "y": 873.91,
+                         "w": 360,
+                         "h": 393.05
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 930,
+                           "y": 873.91,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 930,
+                             "y": 873.91,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 930,
+                               "y": 873.91,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 945,
+                           "y": 1081.3,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 965,
+                             "y": 1091.3,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 965,
+                               "y": 1092.3,
+                               "w": 40.75,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 965,
+                             "y": 1120.3,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 965,
+                               "y": 1122.3,
+                               "w": 272.05,
+                               "h": 60.19
+                              },
+                              "ownText": "Who Americans filter out on dating sites is tied to an overlooked piece of state history, new study finds",
+                              "href": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 965,
+                             "y": 1190.08,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 965,
+                               "y": 1190.08,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 150,
+                       "y": 1296.95,
+                       "w": 390,
+                       "h": 349.86
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 150,
+                         "y": 1296.95,
+                         "w": 360,
+                         "h": 349.86
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 150,
+                           "y": 1296.95,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 150,
+                             "y": 1296.95,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/new-research-in-rats-strengthens-the-biological-case-for-a-thc-to-opioid-gateway-effect-with-one-major-qualifier/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 150,
+                               "y": 1296.95,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 165,
+                           "y": 1504.34,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 185,
+                             "y": 1514.34,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 185,
+                               "y": 1515.34,
+                               "w": 60.5,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 185,
+                             "y": 1543.34,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 185,
+                               "y": 1545.34,
+                               "w": 285.94,
+                               "h": 60.19
+                              },
+                              "ownText": "New research in rats strengthens the biological case for a THC-to-opioid gateway effect, with one major qualifier",
+                              "href": "https://www.psypost.org/new-research-in-rats-strengthens-the-biological-case-for-a-thc-to-opioid-gateway-effect-with-one-major-qualifier/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 185,
+                             "y": 1613.13,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 185,
+                               "y": 1613.13,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 540,
+                       "y": 1296.95,
+                       "w": 390,
+                       "h": 349.86
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 540,
+                         "y": 1296.95,
+                         "w": 360,
+                         "h": 349.86
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 540,
+                           "y": 1296.95,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 540,
+                             "y": 1296.95,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 540,
+                               "y": 1296.95,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 555,
+                           "y": 1504.34,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 575,
+                             "y": 1514.34,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 575,
+                               "y": 1515.34,
+                               "w": 120.03,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 575,
+                             "y": 1543.34,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 575,
+                               "y": 1545.34,
+                               "w": 242.3,
+                               "h": 60.19
+                              },
+                              "ownText": "Keeping sentimental items safely stored away might backfire in a surprising way, study suggests",
+                              "href": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 575,
+                             "y": 1613.13,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 575,
+                               "y": 1613.13,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 930,
+                       "y": 1296.95,
+                       "w": 390,
+                       "h": 349.86
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 930,
+                         "y": 1296.95,
+                         "w": 360,
+                         "h": 349.86
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 930,
+                           "y": 1296.95,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 930,
+                             "y": 1296.95,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/new-study-links-the-appeal-of-donald-trump-and-elon-musk-to-an-old-new-york-political-style/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 930,
+                               "y": 1296.95,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 945,
+                           "y": 1504.34,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 965,
+                             "y": 1514.34,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 965,
+                               "y": 1515.34,
+                               "w": 87.81,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 965,
+                             "y": 1543.34,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 965,
+                               "y": 1545.34,
+                               "w": 271.2,
+                               "h": 60.19
+                              },
+                              "ownText": "New study links the appeal of Donald Trump and Elon Musk to an old New York political style",
+                              "href": "https://www.psypost.org/new-study-links-the-appeal-of-donald-trump-and-elon-musk-to-an-old-new-york-political-style/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 965,
+                             "y": 1613.13,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 965,
+                               "y": 1613.13,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 150,
+                       "y": 1676.81,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 150,
+                         "y": 1676.81,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 150,
+                           "y": 1676.81,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 150,
+                             "y": 1676.81,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/psychology-says-the-patience-many-1970s-kids-feel-in-their-50s-is-real-just-not-for-the-reason-nostalgia-tells-you/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 150,
+                               "y": 1676.81,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 165,
+                           "y": 1884.2,
+                           "w": 330,
+                           "h": 164.06
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 185,
+                             "y": 1894.2,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 185,
+                               "y": 1895.2,
+                               "w": 138.78,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 185,
+                             "y": 1923.2,
+                             "w": 290,
+                             "h": 86.38
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 185,
+                               "y": 1925.2,
+                               "w": 267.56,
+                               "h": 81.78
+                              },
+                              "ownText": "Psychology says the patience many 1970s kids feel in their 50s is real — just not for the reason nostalgia tells you",
+                              "href": "https://www.psypost.org/psychology-says-the-patience-many-1970s-kids-feel-in-their-50s-is-real-just-not-for-the-reason-nostalgia-tells-you/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 185,
+                             "y": 2014.58,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 185,
+                               "y": 2014.58,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 540,
+                       "y": 1676.81,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 540,
+                         "y": 1676.81,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 540,
+                           "y": 1676.81,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 540,
+                             "y": 1676.81,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/psychology-says-how-close-you-cuddle-at-lights-out-isnt-about-your-solo-sleep-style-its-tied-to-something-quieter-you-carry-into-bed/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 540,
+                               "y": 1676.81,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 555,
+                           "y": 1884.2,
+                           "w": 330,
+                           "h": 164.06
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 575,
+                             "y": 1894.2,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 575,
+                               "y": 1895.2,
+                               "w": 138.78,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 575,
+                             "y": 1923.2,
+                             "w": 290,
+                             "h": 86.38
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 575,
+                               "y": 1925.2,
+                               "w": 289.03,
+                               "h": 81.78
+                              },
+                              "ownText": "Psychology says how close you cuddle at lights-out isn’t about your solo sleep style — it’s tied to something quieter you carry into bed",
+                              "href": "https://www.psypost.org/psychology-says-how-close-you-cuddle-at-lights-out-isnt-about-your-solo-sleep-style-its-tied-to-something-quieter-you-carry-into-bed/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 575,
+                             "y": 2014.58,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 575,
+                               "y": 2014.58,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "tag": "article",
+                      "class": "jeg_post jeg_pl_md_card format-standard",
+                      "rect": {
+                       "x": 930,
+                       "y": 1676.81,
+                       "w": 390,
+                       "h": 371.45
+                      },
+                      "children": [
+                       {
+                        "tag": "div",
+                        "class": "jeg_inner_post",
+                        "rect": {
+                         "x": 930,
+                         "y": 1676.81,
+                         "w": 360,
+                         "h": 371.45
+                        },
+                        "children": [
+                         {
+                          "tag": "div",
+                          "class": "jeg_thumb",
+                          "rect": {
+                           "x": 930,
+                           "y": 1676.81,
+                           "w": 360,
+                           "h": 257.39
+                          },
+                          "children": [
+                           {
+                            "tag": "a",
+                            "rect": {
+                             "x": 930,
+                             "y": 1676.81,
+                             "w": 360,
+                             "h": 257.39
+                            },
+                            "href": "https://www.psypost.org/your-shopping-habits-may-subtly-reshape-how-you-think-about-romantic-commitment/",
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "thumbnail-container animate-lazy  size-715",
+                              "rect": {
+                               "x": 930,
+                               "y": 1676.81,
+                               "w": 360,
+                               "h": 257.39
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "tag": "div",
+                          "class": "jeg_postblock_content",
+                          "rect": {
+                           "x": 945,
+                           "y": 1884.2,
+                           "w": 330,
+                           "h": 142.47
+                          },
+                          "children": [
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_category",
+                            "rect": {
+                             "x": 965,
+                             "y": 1894.2,
+                             "w": 290,
+                             "h": 21
+                            },
+                            "children": [
+                             {
+                              "tag": "span",
+                              "rect": {
+                               "x": 965,
+                               "y": 1895.2,
+                               "w": 55.64,
+                               "h": 18
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "h3",
+                            "class": "jeg_post_title",
+                            "rect": {
+                             "x": 965,
+                             "y": 1923.2,
+                             "w": 290,
+                             "h": 64.78
+                            },
+                            "children": [
+                             {
+                              "tag": "a",
+                              "rect": {
+                               "x": 965,
+                               "y": 1925.2,
+                               "w": 281.86,
+                               "h": 60.19
+                              },
+                              "ownText": "Your shopping habits may subtly reshape how you think about romantic commitment",
+                              "href": "https://www.psypost.org/your-shopping-habits-may-subtly-reshape-how-you-think-about-romantic-commitment/"
+                             }
+                            ]
+                           },
+                           {
+                            "tag": "div",
+                            "class": "jeg_post_meta",
+                            "rect": {
+                             "x": 965,
+                             "y": 1992.98,
+                             "w": 290,
+                             "h": 18.69
+                            },
+                            "children": [
+                             {
+                              "tag": "div",
+                              "class": "jeg_meta_date",
+                              "rect": {
+                               "x": 965,
+                               "y": 1992.98,
+                               "w": 114.59,
+                               "h": 18.69
+                              },
+                              "childCount": 1
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "div",
+              "class": "jeg_block_navigation",
+              "rect": {
+               "x": 150,
+               "y": 2098.27,
+               "w": 1140,
+               "h": 32
+              },
+              "children": [
+               {
+                "tag": "div",
+                "class": "jeg_block_loadmore",
+                "rect": {
+                 "x": 150,
+                 "y": 2098.27,
+                 "w": 1140,
+                 "h": 32
+                },
+                "children": [
+                 {
+                  "tag": "a",
+                  "rect": {
+                   "x": 549,
+                   "y": 2100.27,
+                   "w": 342,
+                   "h": 30
+                  },
+                  "ownText": "Load More",
+                  "href": "#"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "script",
+              "rect": {
+               "x": 0,
+               "y": 0,
+               "w": 0,
+               "h": 0
+              },
+              "ownText": "var jnews_module_236924_0_6b179fea712bd = {\"paged\":1,\"column_class\":\"jeg_col_3o3\",\"class\":\"jnews_block_11\",\"date_format\":\"default\",\"date_for"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "footerTree": {
+  "tag": "div",
+  "id": "footer",
+  "class": "footer-holder",
+  "rect": {
+   "x": 0,
+   "y": 2170.27,
+   "w": 1440,
+   "h": 420.39
+  },
+  "children": [
+   {
+    "tag": "div",
+    "class": "jeg_footer jeg_footer_1 dark",
+    "rect": {
+     "x": 0,
+     "y": 2170.27,
+     "w": 1440,
+     "h": 420.39
+    },
+    "children": [
+     {
+      "tag": "div",
+      "class": "jeg_footer_container jeg_container",
+      "rect": {
+       "x": 0,
+       "y": 2170.27,
+       "w": 1440,
+       "h": 420.39
+      },
+      "children": [
+       {
+        "tag": "div",
+        "class": "jeg_footer_content",
+        "rect": {
+         "x": 0,
+         "y": 2170.27,
+         "w": 1440,
+         "h": 420.39
+        },
+        "children": [
+         {
+          "tag": "div",
+          "class": "container",
+          "rect": {
+           "x": 135,
+           "y": 2170.27,
+           "w": 1170,
+           "h": 420.39
+          },
+          "children": [
+           {
+            "tag": "div",
+            "class": "row",
+            "rect": {
+             "x": 135,
+             "y": 2170.27,
+             "w": 1170,
+             "h": 317
+            },
+            "children": [
+             {
+              "tag": "div",
+              "class": "jeg_footer_primary clearfix",
+              "rect": {
+               "x": 135,
+               "y": 2170.27,
+               "w": 1170,
+               "h": 317
+              },
+              "children": [
+               {
+                "tag": "div",
+                "class": "col-md-4 footer_column",
+                "rect": {
+                 "x": 135,
+                 "y": 2230.27,
+                 "w": 390,
+                 "h": 122.38
+                },
+                "children": [
+                 {
+                  "tag": "div",
+                  "id": "jnews_about-2",
+                  "class": "footer_widget widget_jnews_about",
+                  "rect": {
+                   "x": 150,
+                   "y": 2230.27,
+                   "w": 360,
+                   "h": 122.38
+                  },
+                  "children": [
+                   {
+                    "tag": "div",
+                    "class": "jeg_about",
+                    "rect": {
+                     "x": 150,
+                     "y": 2230.27,
+                     "w": 360,
+                     "h": 122.38
+                    },
+                    "children": [
+                     {
+                      "tag": "p",
+                      "rect": {
+                       "x": 150,
+                       "y": 2230.27,
+                       "w": 360,
+                       "h": 122.38
+                      },
+                      "ownText": "PsyPost is a psychology and neuroscience news website dedicated to reporting the latest research on human behavior, cognition, and society. ",
+                      "children": [
+                       {
+                        "tag": "a",
+                        "rect": {
+                         "x": 337.78,
+                         "y": 2327.05,
+                         "w": 124.02,
+                         "h": 20
+                        },
+                        "ownText": "READ MORE...",
+                        "href": "https://www.psypost.org/about/"
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "tag": "div",
+                "class": "col-md-4 footer_column",
+                "rect": {
+                 "x": 525,
+                 "y": 2230.27,
+                 "w": 390,
+                 "h": 217
+                },
+                "children": [
+                 {
+                  "tag": "div",
+                  "id": "nav_menu-3",
+                  "class": "footer_widget widget_nav_menu",
+                  "rect": {
+                   "x": 540,
+                   "y": 2230.27,
+                   "w": 360,
+                   "h": 217
+                  },
+                  "children": [
+                   {
+                    "tag": "div",
+                    "class": "menu-footer-categories-container",
+                    "rect": {
+                     "x": 540,
+                     "y": 2230.27,
+                     "w": 360,
+                     "h": 217
+                    },
+                    "children": [
+                     {
+                      "tag": "ul",
+                      "id": "menu-footer-categories",
+                      "class": "menu",
+                      "rect": {
+                       "x": 540,
+                       "y": 2230.27,
+                       "w": 360,
+                       "h": 217
+                      },
+                      "children": [
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230826",
+                        "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230826",
+                        "rect": {
+                         "x": 540,
+                         "y": 2230.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 540,
+                           "y": 2230.27,
+                           "w": 117.03,
+                           "h": 21
+                          },
+                          "ownText": "Mental Health",
+                          "href": "https://www.psypost.org/exclusive/mentalhealth/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230820",
+                        "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230820",
+                        "rect": {
+                         "x": 540,
+                         "y": 2261.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 540,
+                           "y": 2261.27,
+                           "w": 121.02,
+                           "h": 21
+                          },
+                          "ownText": "Neuroimaging",
+                          "href": "https://www.psypost.org/exclusive/neuroimaging/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230821",
+                        "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230821",
+                        "rect": {
+                         "x": 540,
+                         "y": 2292.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 540,
+                           "y": 2292.27,
+                           "w": 203.08,
+                           "h": 21
+                          },
+                          "ownText": "Personality Psychology",
+                          "href": "https://www.psypost.org/exclusive/personality-psychology/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230823",
+                        "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230823",
+                        "rect": {
+                         "x": 540,
+                         "y": 2323.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 540,
+                           "y": 2323.27,
+                           "w": 159.06,
+                           "h": 21
+                          },
+                          "ownText": "Social Psychology",
+                          "href": "https://www.psypost.org/exclusive/social/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230824",
+                        "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230824",
+                        "rect": {
+                         "x": 540,
+                         "y": 2354.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 540,
+                           "y": 2354.27,
+                           "w": 176.05,
+                           "h": 21
+                          },
+                          "ownText": "Artificial Intelligence",
+                          "href": "https://www.psypost.org/exclusive/artificial-intelligence/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230825",
+                        "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230825",
+                        "rect": {
+                         "x": 540,
+                         "y": 2385.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 540,
+                           "y": 2385.27,
+                           "w": 155.06,
+                           "h": 21
+                          },
+                          "ownText": "Cognitive Science",
+                          "href": "https://www.psypost.org/exclusive/cognition/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230822",
+                        "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230822",
+                        "rect": {
+                         "x": 540,
+                         "y": 2416.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 540,
+                           "y": 2416.27,
+                           "w": 187.06,
+                           "h": 21
+                          },
+                          "ownText": "Psychopharmacology",
+                          "href": "https://www.psypost.org/exclusive/drugs/"
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "tag": "div",
+                "class": "col-md-4 footer_column",
+                "rect": {
+                 "x": 915,
+                 "y": 2230.27,
+                 "w": 390,
+                 "h": 186
+                },
+                "children": [
+                 {
+                  "tag": "div",
+                  "id": "nav_menu-4",
+                  "class": "footer_widget widget_nav_menu",
+                  "rect": {
+                   "x": 930,
+                   "y": 2230.27,
+                   "w": 360,
+                   "h": 186
+                  },
+                  "children": [
+                   {
+                    "tag": "div",
+                    "class": "menu-footer-container",
+                    "rect": {
+                     "x": 930,
+                     "y": 2230.27,
+                     "w": 360,
+                     "h": 186
+                    },
+                    "children": [
+                     {
+                      "tag": "ul",
+                      "id": "menu-footer",
+                      "class": "menu",
+                      "rect": {
+                       "x": 930,
+                       "y": 2230.27,
+                       "w": 360,
+                       "h": 186
+                      },
+                      "children": [
+                       {
+                        "tag": "li",
+                        "id": "menu-item-60437",
+                        "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-60437",
+                        "rect": {
+                         "x": 930,
+                         "y": 2230.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 930,
+                           "y": 2230.27,
+                           "w": 93.02,
+                           "h": 21
+                          },
+                          "ownText": "Contact us",
+                          "href": "https://www.psypost.org/contact-us/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-230819",
+                        "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-230819",
+                        "rect": {
+                         "x": 930,
+                         "y": 2261.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 930,
+                           "y": 2261.27,
+                           "w": 91.06,
+                           "h": 21
+                          },
+                          "ownText": "Disclaimer",
+                          "href": "https://www.psypost.org/disclaimer/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-60388",
+                        "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-60388",
+                        "rect": {
+                         "x": 930,
+                         "y": 2292.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 930,
+                           "y": 2292.27,
+                           "w": 121.08,
+                           "h": 21
+                          },
+                          "ownText": "Privacy policy",
+                          "href": "https://www.psypost.org/privacy-policy/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-168134",
+                        "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-168134",
+                        "rect": {
+                         "x": 930,
+                         "y": 2323.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 930,
+                           "y": 2323.27,
+                           "w": 185.69,
+                           "h": 21
+                          },
+                          "ownText": "Terms and conditions",
+                          "href": "https://www.psypost.org/terms-and-conditions/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-236204",
+                        "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-236204",
+                        "rect": {
+                         "x": 930,
+                         "y": 2354.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 930,
+                           "y": 2354.27,
+                           "w": 37.02,
+                           "h": 21
+                          },
+                          "ownText": "FAQ",
+                          "href": "https://www.psypost.org/about/frequently-asked-questions/"
+                         }
+                        ]
+                       },
+                       {
+                        "tag": "li",
+                        "id": "menu-item-236484",
+                        "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-236484",
+                        "rect": {
+                         "x": 930,
+                         "y": 2385.27,
+                         "w": 360,
+                         "h": 31
+                        },
+                        "children": [
+                         {
+                          "tag": "a",
+                          "rect": {
+                           "x": 930,
+                           "y": 2385.27,
+                           "w": 42.02,
+                           "h": 21
+                          },
+                          "ownText": "Jobs",
+                          "href": "https://jobs.psypost.org"
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "div",
+            "class": "jeg_footer_secondary clearfix",
+            "rect": {
+             "x": 150,
+             "y": 2487.27,
+             "w": 1140,
+             "h": 103.39
+            },
+            "children": [
+             {
+              "tag": "div",
+              "class": "footer_right",
+              "rect": {
+               "x": 1173.3,
+               "y": 2518.27,
+               "w": 116.7,
+               "h": 32.39
+              },
+              "children": [
+               {
+                "tag": "p",
+                "class": "copyright",
+                "rect": {
+                 "x": 1173.3,
+                 "y": 2518.27,
+                 "w": 116.7,
+                 "h": 20.39
+                },
+                "ownText": "(c) PsyPost Media Inc"
+               }
+              ]
+             },
+             {
+              "tag": "div",
+              "class": "jeg_social_icon_block socials_widget nobg",
+              "rect": {
+               "x": 150,
+               "y": 2518.27,
+               "w": 251.17,
+               "h": 27.19
+              },
+              "children": [
+               {
+                "tag": "a",
+                "class": "jeg_facebook",
+                "rect": {
+                 "x": 150,
+                 "y": 2518.27,
+                 "w": 9.16,
+                 "h": 27.19
+                },
+                "href": "https://www.facebook.com/PsyPost/",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-facebook",
+                  "rect": {
+                   "x": 150,
+                   "y": 2518.27,
+                   "w": 9.16,
+                   "h": 27.19
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "a",
+                "class": "jeg_twitter",
+                "rect": {
+                 "x": 179.16,
+                 "y": 2518.27,
+                 "w": 16,
+                 "h": 27.19
+                },
+                "href": "https://twitter.com/PsyPost",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-twitter",
+                  "rect": {
+                   "x": 179.16,
+                   "y": 2518.27,
+                   "w": 16,
+                   "h": 27.19
+                  },
+                  "children": [
+                   {
+                    "tag": "span",
+                    "class": "jeg-icon icon-twitter",
+                    "rect": {
+                     "x": 179.16,
+                     "y": 2518.27,
+                     "w": 16,
+                     "h": 27.19
+                    },
+                    "children": [
+                     {
+                      "tag": "svg",
+                      "rect": {
+                       "x": 179.16,
+                       "y": 2523.27,
+                       "w": 16,
+                       "h": 16
+                      },
+                      "children": [
+                       {
+                        "tag": "path",
+                        "rect": {
+                         "x": 179.99,
+                         "y": 2524.77,
+                         "w": 14.38,
+                         "h": 13
+                        }
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "tag": "a",
+                "class": "jeg_linkedin",
+                "rect": {
+                 "x": 215.16,
+                 "y": 2518.27,
+                 "w": 13.72,
+                 "h": 27.19
+                },
+                "href": "https://www.linkedin.com/company/psypost/",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-linkedin",
+                  "rect": {
+                   "x": 215.16,
+                   "y": 2518.27,
+                   "w": 13.72,
+                   "h": 27.19
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "a",
+                "class": "jeg_instagram",
+                "rect": {
+                 "x": 248.88,
+                 "y": 2518.27,
+                 "w": 13.72,
+                 "h": 27.19
+                },
+                "href": "https://instagram.com/psypost",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-instagram",
+                  "rect": {
+                   "x": 248.88,
+                   "y": 2518.27,
+                   "w": 13.72,
+                   "h": 27.19
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "a",
+                "class": "jeg_rss",
+                "rect": {
+                 "x": 282.59,
+                 "y": 2518.27,
+                 "w": 12.58,
+                 "h": 27.19
+                },
+                "href": "https://www.psypost.org/feed",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-rss",
+                  "rect": {
+                   "x": 282.59,
+                   "y": 2518.27,
+                   "w": 12.58,
+                   "h": 27.19
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "a",
+                "class": "jeg_youtube",
+                "rect": {
+                 "x": 315.17,
+                 "y": 2518.27,
+                 "w": 16,
+                 "h": 27.19
+                },
+                "href": "https://www.youtube.com/channel/UCV5KKRYpertUH3kf6muXOyA",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-youtube-play",
+                  "rect": {
+                   "x": 315.17,
+                   "y": 2518.27,
+                   "w": 16,
+                   "h": 27.19
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "a",
+                "class": "jeg_threads",
+                "rect": {
+                 "x": 351.17,
+                 "y": 2521.27,
+                 "w": 14,
+                 "h": 23.09
+                },
+                "href": "https://www.threads.net/@psypost",
+                "children": [
+                 {
+                  "tag": "span",
+                  "class": "jeg-icon icon-threads",
+                  "rect": {
+                   "x": 351.17,
+                   "y": 2521.27,
+                   "w": 14,
+                   "h": 23.09
+                  },
+                  "children": [
+                   {
+                    "tag": "svg",
+                    "rect": {
+                     "x": 351.17,
+                     "y": 2523.27,
+                     "w": 14,
+                     "h": 16
+                    },
+                    "children": [
+                     {
+                      "tag": "path",
+                      "rect": {
+                       "x": 351.69,
+                       "y": 2523.77,
+                       "w": 12.91,
+                       "h": 15
+                      }
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "tag": "a",
+                "class": "jeg_bluesky",
+                "rect": {
+                 "x": 385.17,
+                 "y": 2521.27,
+                 "w": 16,
+                 "h": 23.09
+                },
+                "href": "https://bsky.app/profile/psypost.bsky.social",
+                "children": [
+                 {
+                  "tag": "span",
+                  "class": "jeg-icon icon-bluesky",
+                  "rect": {
+                   "x": 385.17,
+                   "y": 2521.27,
+                   "w": 16,
+                   "h": 23.09
+                  },
+                  "children": [
+                   {
+                    "tag": "svg",
+                    "rect": {
+                     "x": 385.17,
+                     "y": 2523.27,
+                     "w": 16,
+                     "h": 16
+                    },
+                    "children": [
+                     {
+                      "tag": "path",
+                      "rect": {
+                       "x": 385.22,
+                       "y": 2524.26,
+                       "w": 15.91,
+                       "h": 14
+                      }
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "headerTree": {
+  "tag": "div",
+  "class": "jeg_header normal",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 41
+  },
+  "children": [
+   {
+    "tag": "div",
+    "class": "jeg_topbar jeg_container jeg_navbar_wrapper normal",
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 41
+    },
+    "children": [
+     {
+      "tag": "div",
+      "class": "container",
+      "rect": {
+       "x": 135,
+       "y": 0,
+       "w": 1170,
+       "h": 40
+      },
+      "children": [
+       {
+        "tag": "div",
+        "class": "jeg_nav_row",
+        "rect": {
+         "x": 150,
+         "y": 0,
+         "w": 1140,
+         "h": 40
+        },
+        "children": [
+         {
+          "tag": "div",
+          "class": "jeg_nav_col jeg_nav_left  jeg_nav_normal",
+          "rect": {
+           "x": 150,
+           "y": 4,
+           "w": 145.89,
+           "h": 32
+          },
+          "children": [
+           {
+            "tag": "div",
+            "class": "item_wrap jeg_nav_alignleft",
+            "rect": {
+             "x": 150,
+             "y": 4,
+             "w": 145.89,
+             "h": 32
+            },
+            "children": [
+             {
+              "tag": "div",
+              "class": "jeg_nav_item jeg_logo jeg_desktop_logo",
+              "rect": {
+               "x": 150,
+               "y": 4,
+               "w": 117.89,
+               "h": 32
+              },
+              "children": [
+               {
+                "tag": "div",
+                "class": "site-title",
+                "rect": {
+                 "x": 150,
+                 "y": 4,
+                 "w": 117.89,
+                 "h": 32
+                },
+                "children": [
+                 {
+                  "tag": "a",
+                  "rect": {
+                   "x": 150,
+                   "y": 4,
+                   "w": 117.89,
+                   "h": 32
+                  },
+                  "ownText": "PsyPost",
+                  "href": "https://www.psypost.org/"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "class": "jeg_nav_col jeg_nav_center  jeg_nav_grow",
+          "rect": {
+           "x": 295.89,
+           "y": -5.5,
+           "w": 751.78,
+           "h": 51
+          },
+          "children": [
+           {
+            "tag": "div",
+            "class": "item_wrap jeg_nav_aligncenter",
+            "rect": {
+             "x": 295.89,
+             "y": -5.5,
+             "w": 751.78,
+             "h": 51
+            },
+            "children": [
+             {
+              "tag": "div",
+              "class": "jeg_nav_item jeg_main_menu_wrapper",
+              "rect": {
+               "x": 362.66,
+               "y": -5.5,
+               "w": 618.23,
+               "h": 51
+              },
+              "children": [
+               {
+                "tag": "div",
+                "class": "jeg_mainmenu_wrap",
+                "rect": {
+                 "x": 362.66,
+                 "y": -5.5,
+                 "w": 618.23,
+                 "h": 0
+                },
+                "children": [
+                 {
+                  "tag": "ul",
+                  "class": "jeg_menu jeg_main_menu jeg_menu_style_1 sf-js-enabled sf-arrows",
+                  "rect": {
+                   "x": 362.66,
+                   "y": -5.5,
+                   "w": 618.23,
+                   "h": 0
+                  },
+                  "children": [
+                   {
+                    "tag": "li",
+                    "id": "menu-item-64709",
+                    "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav",
+                    "rect": {
+                     "x": 362.66,
+                     "y": -5.5,
+                     "w": 125.31,
+                     "h": 51
+                    },
+                    "children": [
+                     {
+                      "tag": "a",
+                      "rect": {
+                       "x": 362.66,
+                       "y": 4.5,
+                       "w": 113.31,
+                       "h": 31.59
+                      },
+                      "ownText": "Mental Health",
+                      "href": "https://www.psypost.org/exclusive/mentalhealth/"
+                     }
+                    ]
+                   },
+                   {
+                    "tag": "li",
+                    "id": "menu-item-64710",
+                    "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav",
+                    "rect": {
+                     "x": 487.97,
+                     "y": -5.5,
+                     "w": 164.75,
+                     "h": 51
+                    },
+                    "children": [
+                     {
+                      "tag": "a",
+                      "rect": {
+                       "x": 487.97,
+                       "y": 4.5,
+                       "w": 152.75,
+                       "h": 31.59
+                      },
+                      "ownText": "Social Psychology",
+                      "href": "https://www.psypost.org/exclusive/social/"
+                     }
+                    ]
+                   },
+                   {
+                    "tag": "li",
+                    "id": "menu-item-64711",
+                    "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgnav",
+                    "rect": {
+                     "x": 652.72,
+                     "y": -5.5,
+                     "w": 155.14,
+                     "h": 51
+                    },
+                    "children": [
+                     {
+                      "tag": "a",
+                      "rect": {
+                       "x": 652.72,
+                       "y": 4.5,
+                       "w": 143.14,
+                       "h": 31.59
+                      },
+                      "ownText": "Cognitive Science",
+                      "href": "https://www.psypost.org/exclusive/cognition/"
+                     }
+                    ]
+                   },
+                   {
+                    "tag": "li",
+                    "id": "menu-item-222259",
+                    "class": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-222259 bgnav",
+                    "rect": {
+                     "x": 807.86,
+                     "y": -5.5,
+                     "w": 124.8,
+                     "h": 51
+                    },
+                    "children": [
+                     {
+                      "tag": "a",
+                      "rect": {
+                       "x": 807.86,
+                       "y": 4.5,
+                       "w": 112.8,
+                       "h": 31.59
+                      },
+                      "ownText": "Neuroscience",
+                      "href": "https://www.psypost.org/exclusive/neuroimaging/"
+                     }
+                    ]
+                   },
+                   {
+                    "tag": "li",
+                    "id": "menu-item-222839",
+                    "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-222839 bgnav",
+                    "rect": {
+                     "x": 932.66,
+                     "y": -5.5,
+                     "w": 48.23,
+                     "h": 51
+                    },
+                    "children": [
+                     {
+                      "tag": "a",
+                      "rect": {
+                       "x": 932.66,
+                       "y": 4.5,
+                       "w": 48.23,
+                       "h": 31.59
+                      },
+                      "ownText": "About",
+                      "href": "https://www.psypost.org/about/"
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "class": "jeg_nav_col jeg_nav_right  jeg_nav_normal",
+          "rect": {
+           "x": 1047.67,
+           "y": 0,
+           "w": 242.33,
+           "h": 40
+          },
+          "children": [
+           {
+            "tag": "div",
+            "class": "item_wrap jeg_nav_alignright",
+            "rect": {
+             "x": 1047.67,
+             "y": 0,
+             "w": 242.33,
+             "h": 40
+            },
+            "children": [
+             {
+              "tag": "div",
+              "class": "jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand",
+              "rect": {
+               "x": 1047.67,
+               "y": 0,
+               "w": 26,
+               "h": 40
+              },
+              "children": [
+               {
+                "tag": "a",
+                "class": "jeg_search_toggle",
+                "rect": {
+                 "x": 1047.67,
+                 "y": 0,
+                 "w": 13,
+                 "h": 40
+                },
+                "href": "#",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-search",
+                  "rect": {
+                   "x": 1047.67,
+                   "y": 13,
+                   "w": 13,
+                   "h": 14
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "form",
+                "class": "jeg_search_form",
+                "rect": {
+                 "x": 747.67,
+                 "y": 40,
+                 "w": 325,
+                 "h": 2
+                },
+                "children": [
+                 {
+                  "tag": "input",
+                  "class": "jeg_search_input",
+                  "rect": {
+                   "x": 748.67,
+                   "y": 41,
+                   "w": 323,
+                   "h": 40
+                  }
+                 },
+                 {
+                  "tag": "button",
+                  "class": "jeg_search_button btn",
+                  "rect": {
+                   "x": 1016.17,
+                   "y": 41,
+                   "w": 35.5,
+                   "h": 0
+                  },
+                  "children": [
+                   {
+                    "tag": "i",
+                    "class": "fa fa-search",
+                    "rect": {
+                     "x": 1026.17,
+                     "y": 42,
+                     "w": 13.5,
+                     "h": 14
+                    }
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "tag": "div",
+                "class": "jeg_search_result jeg_search_hide with_result",
+                "rect": {
+                 "x": 0,
+                 "y": 0,
+                 "w": 0,
+                 "h": 0
+                },
+                "children": [
+                 {
+                  "tag": "div",
+                  "class": "search-result-wrapper",
+                  "rect": {
+                   "x": 0,
+                   "y": 0,
+                   "w": 0,
+                   "h": 0
+                  }
+                 },
+                 {
+                  "tag": "div",
+                  "class": "search-link search-noresult",
+                  "rect": {
+                   "x": 0,
+                   "y": 0,
+                   "w": 0,
+                   "h": 0
+                  },
+                  "ownText": "No Result"
+                 },
+                 {
+                  "tag": "div",
+                  "class": "search-link search-all-button",
+                  "rect": {
+                   "x": 0,
+                   "y": 0,
+                   "w": 0,
+                   "h": 0
+                  },
+                  "ownText": "View All Result",
+                  "children": [
+                   {
+                    "tag": "i",
+                    "class": "fa fa-search",
+                    "rect": {
+                     "x": 0,
+                     "y": 0,
+                     "w": 0,
+                     "h": 0
+                    }
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "div",
+              "class": "jeg_nav_item jeg_button_1",
+              "rect": {
+               "x": 1073.67,
+               "y": 0,
+               "w": 90.13,
+               "h": 40
+              },
+              "children": [
+               {
+                "tag": "a",
+                "class": "btn default",
+                "rect": {
+                 "x": 1085.67,
+                 "y": 7,
+                 "w": 65.13,
+                 "h": 26
+                },
+                "ownText": "Join",
+                "href": "https://www.psypost.org/membership-account/membership-levels/",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-plus-square",
+                  "rect": {
+                   "x": 1095.67,
+                   "y": 12,
+                   "w": 12.5,
+                   "h": 14
+                  }
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "div",
+              "class": "jeg_nav_item jeg_button_2",
+              "rect": {
+               "x": 1163.8,
+               "y": 0,
+               "w": 126.2,
+               "h": 40
+              },
+              "children": [
+               {
+                "tag": "a",
+                "class": "btn default",
+                "rect": {
+                 "x": 1175.8,
+                 "y": 7,
+                 "w": 114.2,
+                 "h": 26
+                },
+                "ownText": "My Account",
+                "href": "https://www.psypost.org/membership-account/",
+                "children": [
+                 {
+                  "tag": "i",
+                  "class": "fa fa-user",
+                  "rect": {
+                   "x": 1185.8,
+                   "y": 12,
+                   "w": 10.5,
+                   "h": 14
+                  }
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "cardHTML": "<article class=\"jeg_post jeg_pl_md_card format-standard\">\n                    <div class=\"jeg_inner_post\">\n                        <div class=\"jeg_thumb\">\n                            \n                            <a href=\"https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/\" aria-label=\"Read article: Women perceive rivals as more flirtatious after smelling compound found in male sweat, study finds\"><div class=\"thumbnail-container animate-lazy  size-715 \"><img width=\"350\" height=\"250\" src=\"https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2025/11/woman-smelling-clothes-350x250.jpg\" class=\"wp-post-image lazyautosizes lazyloaded\" alt=\"Study identifies creativity and resilience as positive aspects of ADHD diagnosis\" decoding=\"async\" data-src=\"https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2025/11/woman-smelling-clothes-350x250.jpg\" data-sizes=\"auto\" data-expand=\"700\" sizes=\"360px\"></div></a>\n                        </div>\n                        <div class=\"jeg_postblock_content\">\n                            <div class=\"jeg_post_category\">\n                                <span>\n                                    <a href=\"https://www.psypost.org/exclusive/evolutionary-psychology/\">Evolutionary Psychology</a>\n                                </span>\n                            </div>\n                            <h3 class=\"jeg_post_title\">\n                                <a href=\"https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/\">Women perceive rivals as more flirtatious after smelling compound found in male sweat, study finds</a>\n                            </h3>\n                            <div class=\"jeg_post_meta\"><div class=\"jeg_meta_date\"><a href=\"https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/\"><i class=\"fa fa-clock-o\"></i> December 7, 2026</a></div></div>\n                        </div>\n                    </div>\n                </article>",
+ "headerHTML": "<div class=\"jeg_header normal\">\n    <div class=\"jeg_topbar jeg_container jeg_navbar_wrapper normal\">\n    <div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item jeg_logo jeg_desktop_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\" style=\"padding: 0 0 0 0;\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center  jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_main_menu_wrapper\">\n<div class=\"jeg_mainmenu_wrap\"><ul class=\"jeg_menu jeg_main_menu jeg_menu_style_1 sf-js-enabled sf-arrows\" data-animation=\"slide\" style=\"touch-action: pan-y;\"><li id=\"menu-item-64709\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-64710\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-64711\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science</a></li>\n<li id=\"menu-item-222259\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-222259 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/neuroimaging/\">Neuroscience</a></li>\n<li id=\"menu-item-222839\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-222839 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/about/\">About</a></li>\n</ul></div></div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <!-- Search Icon -->\n<div class=\"jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand\">\n    <a href=\"#\" class=\"jeg_search_toggle\" aria-label=\"Search Button\"><i class=\"fa fa-search\"></i></a>\n    <form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_1\">\n    \t\t<a href=\"https://www.psypost.org/membership-account/membership-levels/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-plus-square\"></i>\n\t\t\tJoin\t\t</a>\n\t\t</div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_2\">\n    \t\t<a href=\"https://www.psypost.org/membership-account/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-user\"></i>\n\t\t\tMy Account\t\t</a>\n\t\t</div>                    </div>\n                </div>\n\n                        </div>\n    </div>\n</div><!-- /.jeg_container --></div>",
+ "footerHTML": "<div class=\"footer-holder\" id=\"footer\" data-id=\"footer\">\n\t\t\t<div class=\"jeg_footer jeg_footer_1 dark\">\n    <div class=\"jeg_footer_container jeg_container\">\n        <div class=\"jeg_footer_content\">\n            <div class=\"container\">\n\n                <div class=\"row\">\n                    <div class=\"jeg_footer_primary clearfix\">\n                        <div class=\"col-md-4 footer_column\">\n                            <div class=\"footer_widget widget_jnews_about\" id=\"jnews_about-2\">        <div class=\"jeg_about \">\n\t\t\t\t\t\t\t\t\t            <p>PsyPost is a psychology and neuroscience news website dedicated to reporting the latest research on human behavior, cognition, and society. (<a href=\"https://www.psypost.org/about/\">READ MORE...</a>)</p>\n\n\t\t\t        </div>\n\t\t</div>                        </div>\n                        <div class=\"col-md-4 footer_column\">\n                            <div class=\"footer_widget widget_nav_menu\" id=\"nav_menu-3\"><div class=\"menu-footer-categories-container\"><ul id=\"menu-footer-categories\" class=\"menu\"><li id=\"menu-item-230826\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230826\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-230820\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230820\"><a href=\"https://www.psypost.org/exclusive/neuroimaging/\">Neuroimaging</a></li>\n<li id=\"menu-item-230821\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230821\"><a href=\"https://www.psypost.org/exclusive/personality-psychology/\">Personality Psychology</a></li>\n<li id=\"menu-item-230823\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230823\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-230824\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230824\"><a href=\"https://www.psypost.org/exclusive/artificial-intelligence/\">Artificial Intelligence</a></li>\n<li id=\"menu-item-230825\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230825\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science</a></li>\n<li id=\"menu-item-230822\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-230822\"><a href=\"https://www.psypost.org/exclusive/drugs/\">Psychopharmacology</a></li>\n</ul></div></div>                        </div>\n                        <div class=\"col-md-4 footer_column\">\n                            <div class=\"footer_widget widget_nav_menu\" id=\"nav_menu-4\"><div class=\"menu-footer-container\"><ul id=\"menu-footer\" class=\"menu\"><li id=\"menu-item-60437\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-60437\"><a href=\"https://www.psypost.org/contact-us/\">Contact us</a></li>\n<li id=\"menu-item-230819\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-230819\"><a href=\"https://www.psypost.org/disclaimer/\">Disclaimer</a></li>\n<li id=\"menu-item-60388\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-60388\"><a href=\"https://www.psypost.org/privacy-policy/\">Privacy policy</a></li>\n<li id=\"menu-item-168134\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-168134\"><a href=\"https://www.psypost.org/terms-and-conditions/\">Terms and conditions</a></li>\n<li id=\"menu-item-236204\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-236204\"><a href=\"https://www.psypost.org/about/frequently-asked-questions/\">FAQ</a></li>\n<li id=\"menu-item-236484\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-236484\"><a href=\"https://jobs.psypost.org\">Jobs</a></li>\n</ul></div></div>                        </div>\n                    </div>\n                </div>\n\n\n                \n                <div class=\"jeg_footer_secondary clearfix\">\n\n                    <!-- secondary footer right -->\n\n                    <div class=\"footer_right\">\n\n                        \n                        \n                                                    <p class=\"copyright\"> (c) PsyPost Media Inc </p>\n                        \n                    </div>\n\n                    <!-- secondary footer left -->\n\n                    \t\t\t<div class=\"jeg_social_icon_block socials_widget nobg\">\n\t\t\t\t<a href=\"https://www.facebook.com/PsyPost/\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Facebook\" class=\"jeg_facebook\"><i class=\"fa fa-facebook\"></i> </a><a href=\"https://twitter.com/PsyPost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Twitter\" class=\"jeg_twitter\"><i class=\"fa fa-twitter\"><span class=\"jeg-icon icon-twitter\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 512 512\"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d=\"M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z\"></path></svg></span></i> </a><a href=\"https://www.linkedin.com/company/psypost/\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on LinkedIn\" class=\"jeg_linkedin\"><i class=\"fa fa-linkedin\"></i> </a><a href=\"https://instagram.com/psypost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Instagram\" class=\"jeg_instagram\"><i class=\"fa fa-instagram\"></i> </a><a href=\"https://www.psypost.org/feed\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on RSS\" class=\"jeg_rss\"><i class=\"fa fa-rss\"></i> </a><a href=\"https://www.youtube.com/channel/UCV5KKRYpertUH3kf6muXOyA\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Youtube\" class=\"jeg_youtube\"><i class=\"fa fa-youtube-play\"></i> </a><a href=\"https://www.threads.net/@psypost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Threads\" class=\"jeg_threads\"><span class=\"jeg-icon icon-threads\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 448 512\"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d=\"M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z\"></path></svg></span> </a><a href=\"https://bsky.app/profile/psypost.bsky.social\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Bluesky\" class=\"jeg_bluesky\"><span class=\"jeg-icon icon-bluesky\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 512 512\"><!--!Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d=\"M111.8 62.2C170.2 105.9 233 194.7 256 242.4c23-47.6 85.8-136.4 144.2-180.2c42.1-31.6 110.3-56 110.3 21.8c0 15.5-8.9 130.5-14.1 149.2C478.2 298 412 314.6 353.1 304.5c102.9 17.5 129.1 75.5 72.5 133.5c-107.4 110.2-154.3-27.6-166.3-62.9l0 0c-1.7-4.9-2.6-7.8-3.3-7.8s-1.6 3-3.3 7.8l0 0c-12 35.3-59 173.1-166.3 62.9c-56.5-58-30.4-116 72.5-133.5C100 314.6 33.8 298 15.7 233.1C10.4 214.4 1.5 99.4 1.5 83.9c0-77.8 68.2-53.4 110.3-21.8z\"></path></svg></span> </a>\t\t\t</div>\n\t\t\t\n                    \n                    \n                </div> <!-- secondary menu -->\n\n                \n\n            </div>\n        </div>\n    </div>\n</div><!-- /.footer -->\n\t\t</div>",
+ "sectionHTMLTail": "cuddle-350x250.jpg\" data-sizes=\"auto\" data-expand=\"700\"></div></a>\n                        </div>\n                        <div class=\"jeg_postblock_content\">\n                            <div class=\"jeg_post_category\">\n                                <span>\n                                    <a href=\"https://www.psypost.org/everyday-psychology/\">Everyday Psychology</a>\n                                </span>\n                            </div>\n                            <h3 class=\"jeg_post_title\">\n                                <a href=\"https://www.psypost.org/psychology-says-how-close-you-cuddle-at-lights-out-isnt-about-your-solo-sleep-style-its-tied-to-something-quieter-you-carry-into-bed/\">Psychology says how close you cuddle at lights-out isn’t about your solo sleep style — it’s tied to something quieter you carry into bed</a>\n                            </h3>\n                            <div class=\"jeg_post_meta\"><div class=\"jeg_meta_date\"><a href=\"https://www.psypost.org/psychology-says-how-close-you-cuddle-at-lights-out-isnt-about-your-solo-sleep-style-its-tied-to-something-quieter-you-carry-into-bed/\"><i class=\"fa fa-clock-o\"></i> December 6, 2026</a></div></div>\n                        </div>\n                    </div>\n                </article><article class=\"jeg_post jeg_pl_md_card format-standard\">\n                    <div class=\"jeg_inner_post\">\n                        <div class=\"jeg_thumb\">\n                            \n                            <a href=\"https://www.psypost.org/your-shopping-habits-may-subtly-reshape-how-you-think-about-romantic-commitment/\" aria-label=\"Read article: Your shopping habits may subtly reshape how you think about romantic commitment\"><div class=\"thumbnail-container animate-lazy  size-715 \"><img width=\"350\" height=\"250\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==\" class=\"lazyload wp-post-image\" alt=\"Study finds biological age is the strongest predictor of how people view their dating prospects\" decoding=\"async\" data-src=\"https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/06/happy-couple-laughing-350x250.jpg\" data-sizes=\"auto\" data-expand=\"700\"></div></a>\n                        </div>\n                        <div class=\"jeg_postblock_content\">\n                            <div class=\"jeg_post_category\">\n                                <span>\n                                    <a href=\"https://www.psypost.org/exclusive/social/business/\">Business</a>\n                                </span>\n                            </div>\n                            <h3 class=\"jeg_post_title\">\n                                <a href=\"https://www.psypost.org/your-shopping-habits-may-subtly-reshape-how-you-think-about-romantic-commitment/\">Your shopping habits may subtly reshape how you think about romantic commitment</a>\n                            </h3>\n                            <div class=\"jeg_post_meta\"><div class=\"jeg_meta_date\"><a href=\"https://www.psypost.org/your-shopping-habits-may-subtly-reshape-how-you-think-about-romantic-commitment/\"><i class=\"fa fa-clock-o\"></i> December 6, 2026</a></div></div>\n                        </div>\n                    </div>\n                </article></div></div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jeg_block_navigation\">\n\t\t\t\t\t<div class=\"jeg_block_loadmore \">\n\t\t\t\t\t\t<a href=\"#\" class=\"\" data-load=\"Load More\" data-loading=\"Loading...\"> Load More</a>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t<script>var jnews_module_236924_0_6b179fea712bd = {\"paged\":1,\"column_class\":\"jeg_col_3o3\",\"class\":\"jnews_block_11\",\"date_format\":\"default\",\"date_format_custom\":\"Y\\/m\\/d\",\"excerpt_length\":20,\"pagination_mode\":\"loadmore\",\"pagination_align\":\"center\",\"pagination_navtext\":false,\"pagination_pageinfo\":false,\"pagination_scroll_limit\":false,\"boxed\":false,\"boxed_shadow\":false,\"box_shadow\":false};</script>\n\t\t\t\t\t</div>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t"
+}

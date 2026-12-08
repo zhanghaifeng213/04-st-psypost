@@ -1,0 +1,291 @@
+{
+ ".jeg_navbar_mobile_wrapper": {
+  "sel": ".jeg_navbar_mobile_wrapper",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 1024,
+   "h": 60
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "\"Source Serif Pro\", Helvetica, Arial, sans-serif 18px/30.6px 400",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_navbar_mobile": {
+  "sel": ".jeg_navbar_mobile",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 1024,
+   "h": 60
+  },
+  "bg": "rgb(255, 255, 255)",
+  "font": "\"Source Serif Pro\", Helvetica, Arial, sans-serif 18px/30.6px 400",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_mobile_bottombar": {
+  "sel": ".jeg_mobile_bottombar",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 1024,
+   "h": 60
+  },
+  "bg": "rgb(0, 0, 0)",
+  "font": "\"Source Serif Pro\", Helvetica, Arial, sans-serif 18px/60px 400",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_mobile_bottombar .container": {
+  "sel": ".jeg_mobile_bottombar .container",
+  "rect": {
+   "x": 27,
+   "y": 0,
+   "w": 970,
+   "h": 60
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "\"Source Serif Pro\", Helvetica, Arial, sans-serif 18px/60px 400",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px 15px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_mobile_bottombar .jeg_nav_row": {
+  "sel": ".jeg_mobile_bottombar .jeg_nav_row",
+  "rect": {
+   "x": 42,
+   "y": 0,
+   "w": 940,
+   "h": 60
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "\"Source Serif Pro\", Helvetica, Arial, sans-serif 18px/60px 400",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "display": "flex",
+  "justify": "space-between",
+  "align": "center"
+ },
+ ".jeg_mobile_toggle": {
+  "sel": ".jeg_mobile_toggle",
+  "rect": {
+   "x": 42,
+   "y": 0,
+   "w": 19,
+   "h": 60
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "\"Source Serif Pro\", Helvetica, Arial, sans-serif 22px/60px 400",
+  "color": "rgb(255, 255, 255)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_mobile_toggle i": {
+  "sel": ".jeg_mobile_toggle i",
+  "rect": {
+   "x": 42,
+   "y": 18,
+   "w": 19,
+   "h": 22
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "FontAwesome 22px/22px 400",
+  "color": "rgb(255, 255, 255)",
+  "padding": "0px",
+  "display": "inline-block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_mobile_logo": {
+  "sel": ".jeg_mobile_logo",
+  "rect": {
+   "x": 456,
+   "y": 17,
+   "w": 111,
+   "h": 26
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "\"Source Serif Pro\", Helvetica, Arial, sans-serif 18px/60px 400",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px 10px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_mobile_logo .site-title a": {
+  "sel": ".jeg_mobile_logo .site-title a",
+  "rect": {
+   "x": 466,
+   "y": 17,
+   "w": 91,
+   "h": 26
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "\"Archivo Black\", Helvetica, Arial, sans-serif 26px/26px 400",
+  "color": "rgb(255, 255, 255)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_search_wrapper": {
+  "sel": ".jeg_search_wrapper",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "Archivo, Helvetica, Arial, sans-serif 12px/40px 700",
+  "color": "rgb(117, 117, 117)",
+  "padding": "0px 12px 0px 0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_search_toggle": {
+  "sel": ".jeg_search_toggle",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "Archivo, Helvetica, Arial, sans-serif 14px/40px 700",
+  "color": "rgb(117, 117, 117)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_search_toggle i": {
+  "sel": ".jeg_search_toggle i",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "FontAwesome 14px/14px 400",
+  "color": "rgb(117, 117, 117)",
+  "padding": "0px",
+  "display": "inline-block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_nav_col.jeg_nav_left": {
+  "sel": ".jeg_nav_col.jeg_nav_left",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "Archivo, Helvetica, Arial, sans-serif 12px/40px 700",
+  "color": "rgb(117, 117, 117)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_nav_col.jeg_nav_center": {
+  "sel": ".jeg_nav_col.jeg_nav_center",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "Archivo, Helvetica, Arial, sans-serif 12px/40px 700",
+  "color": "rgb(117, 117, 117)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ ".jeg_nav_col.jeg_nav_right": {
+  "sel": ".jeg_nav_col.jeg_nav_right",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "Archivo, Helvetica, Arial, sans-serif 12px/40px 700",
+  "color": "rgb(117, 117, 117)",
+  "padding": "0px",
+  "display": "block",
+  "justify": "normal",
+  "align": "normal"
+ },
+ "visibleSearchToggles": [
+  {
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "visible": false
+  },
+  {
+   "rect": {
+    "x": 962,
+    "y": 0,
+    "w": 20,
+    "h": 60
+   },
+   "visible": true
+  }
+ ],
+ "rowChildren": [
+  {
+   "cls": "jeg_nav_col jeg_nav_left jeg_nav_normal",
+   "rect": {
+    "x": 42,
+    "y": 0,
+    "w": 29,
+    "h": 60
+   }
+  },
+  {
+   "cls": "jeg_nav_col jeg_nav_center jeg_nav_grow",
+   "rect": {
+    "x": 71,
+    "y": 17,
+    "w": 881,
+    "h": 26
+   }
+  },
+  {
+   "cls": "jeg_nav_col jeg_nav_right jeg_nav_normal",
+   "rect": {
+    "x": 952,
+    "y": 0,
+    "w": 30,
+    "h": 60
+   }
+  }
+ ]
+}

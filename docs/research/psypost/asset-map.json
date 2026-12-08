@@ -1,0 +1,331 @@
+[
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2025/11/woman-smelling-clothes-350x250.jpg",
+  "local": "public/sites/psypost/images/00-woman-smelling-clothes-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 27931
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2025/08/diversity-350x250.jpg",
+  "local": "public/sites/psypost/images/01-diversity-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 38703
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img-1-350x250.jpg",
+  "local": "public/sites/psypost/images/02-img-1-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 20918
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/04/angry-outraged-man-350x250.jpg",
+  "local": "public/sites/psypost/images/03-angry-outraged-man-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 16198
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/jane-fonda-350x250.jpg",
+  "local": "public/sites/psypost/images/04-jane-fonda-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 19254
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/06/brainimg4-350x250.jpg",
+  "local": "public/sites/psypost/images/05-brainimg4-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 17908
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2024/07/man-virtual-reality-vr-headset-350x250.jpg",
+  "local": "public/sites/psypost/images/06-man-virtual-reality-vr-headset-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 15159
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img2-2-350x250.jpg",
+  "local": "public/sites/psypost/images/07-img2-2-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 16674
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2025/04/dating-app-350x250.jpg",
+  "local": "public/sites/psypost/images/08-dating-app-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 21977
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2024/06/lab-rat-350x250.jpg",
+  "local": "public/sites/psypost/images/09-lab-rat-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 16463
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/sentimental-thinking-woman-350x250.jpg",
+  "local": "public/sites/psypost/images/10-sentimental-thinking-woman-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 12203
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/trump-and-musk-350x250.jpg",
+  "local": "public/sites/psypost/images/11-trump-and-musk-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 31676
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img2-1-350x250.jpg",
+  "local": "public/sites/psypost/images/12-img2-1-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 16136
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/cuddle-350x250.jpg",
+  "local": "public/sites/psypost/images/13-cuddle-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 21975
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/06/happy-couple-laughing-350x250.jpg",
+  "local": "public/sites/psypost/images/14-happy-couple-laughing-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 21542
+ },
+ {
+  "kind": "svg",
+  "source": "inline in footer markup",
+  "local": "public/sites/psypost/icons/twitter.svg"
+ },
+ {
+  "kind": "svg",
+  "source": "inline in footer markup",
+  "local": "public/sites/psypost/icons/threads.svg"
+ },
+ {
+  "kind": "svg",
+  "source": "inline in footer markup",
+  "local": "public/sites/psypost/icons/bluesky.svg"
+ },
+ {
+  "kind": "favicon",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_32,h_32/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-32x32.png",
+  "local": "public/sites/psypost/favicon.png",
+  "status": 200,
+  "contentType": "image/png",
+  "bytes": 752
+ },
+ {
+  "kind": "favicon",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_192,h_192/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-192x192.png",
+  "local": "public/sites/psypost/favicon.png",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 8286
+ },
+ {
+  "kind": "favicon",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_180,h_180/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-180x180.png",
+  "local": "public/sites/psypost/favicon.png",
+  "status": 200,
+  "contentType": "image/png",
+  "bytes": 7618
+ },
+ {
+  "kind": "font",
+  "source": "https://www.psypost.org/wp-content/themes/jnews/assets/fonts/jegicon/fonts/jegicon.woff",
+  "local": "public/sites/psypost/fonts/jegicon.woff",
+  "status": 200,
+  "contentType": "font/woff",
+  "bytes": 7144
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/teen-phone-social-media-350x250.jpg",
+  "origin": "https://www.psypost.org/wp-content/uploads/2026/12/teen-phone-social-media-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-00-teen-phone-social-media-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 20243
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img-350x250.jpg",
+  "origin": "https://www.psypost.org/wp-content/uploads/2026/12/img-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-01-img-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 29992
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/man-face-350x250.jpg",
+  "fetched": "https://www.psypost.org/wp-content/uploads/2026/12/man-face-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-02-man-face-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 15406
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/massacre-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/massacre-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-10-massacre-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 20270
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/03/eye-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/03/eye-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-11-eye-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 14384
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img2-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img2-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-12-img2-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 23024
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img1-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/img1-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-13-img1-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 11972
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2022/04/anti-vaccine-1-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2022/04/anti-vaccine-1-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-14-anti-vaccine-1-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 8352
+ },
+ {
+  "kind": "icon",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_32,h_32/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-32x32.png",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_32,h_32/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-32x32.png",
+  "local": "public/sites/psypost/favicon-32x32.png",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 670
+ },
+ {
+  "kind": "icon",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_192,h_192/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-192x192.png",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_192,h_192/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-192x192.png",
+  "local": "public/sites/psypost/favicon-192x192.png",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 8286
+ },
+ {
+  "kind": "icon",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_180,h_180/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-180x180.png",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_180,h_180/https://www.psypost.org/wp-content/uploads/2022/03/cropped-PsyPost-blue-brain-logo-no-name-180x180.png",
+  "local": "public/sites/psypost/apple-touch-icon-180x180.png",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 7260
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/onlinevig-350x250.jpg",
+  "fetched": "https://www.psypost.org/wp-content/uploads/2026/12/onlinevig-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-03-onlinevig-350x250.jpg",
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 13577
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/02/neurons-2-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/02/neurons-2-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-05-neurons-2-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 35524
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/smoking-cannabis-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/smoking-cannabis-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-06-smoking-cannabis-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 11308
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/man-with-pill-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/man-with-pill-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-07-man-with-pill-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 9474
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/mother-and-baby-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/mother-and-baby-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-08-mother-and-baby-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 15372
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/princessplay-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/princessplay-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-09-princessplay-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 29562
+ },
+ {
+  "kind": "image",
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/strangerstalk-350x250.jpg",
+  "fetched": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_350,h_250/https://www.psypost.org/wp-content/uploads/2026/12/strangerstalk-350x250.jpg",
+  "local": "public/sites/psypost/images/p2-04-strangerstalk-350x250.jpg",
+  "status": 200,
+  "contentType": "image/webp",
+  "bytes": 24880
+ }
+]

@@ -1,0 +1,211 @@
+[
+ {
+  "tag": "a",
+  "id": null,
+  "class": "toggle_btn jeg_mobile_toggle",
+  "rect": {
+   "x": 15,
+   "y": 0,
+   "w": 19,
+   "h": 60
+  },
+  "display": "block",
+  "position": "static",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(255, 255, 255)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(255, 255, 255)",
+  "zIndex": "auto",
+  "html": "<a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "jeg_nav_item",
+  "rect": {
+   "x": 15,
+   "y": 0,
+   "w": 29,
+   "h": 60
+  },
+  "display": "block",
+  "position": "static",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px 10px 0px 0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "item_wrap jeg_nav_alignleft",
+  "rect": {
+   "x": 15,
+   "y": 0,
+   "w": 29,
+   "h": 60
+  },
+  "display": "flex",
+  "position": "static",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>                    </div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "jeg_nav_col jeg_nav_left jeg_nav_normal",
+  "rect": {
+   "x": 15,
+   "y": 0,
+   "w": 29,
+   "h": 60
+  },
+  "display": "block",
+  "position": "static",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"jeg_nav_col jeg_nav_left jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>                    </div>\n                </div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "jeg_nav_row",
+  "rect": {
+   "x": 15,
+   "y": 0,
+   "w": 345,
+   "h": 60
+  },
+  "display": "flex",
+  "position": "relative",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_mobile_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <div class=\"jeg_nav_item jeg_search_wrapper jeg_search_popup_expand\">\n    <a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>\n\t<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div>                    </div>\n                </div>\n\n                        </div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "container",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 375,
+   "h": 60
+  },
+  "display": "block",
+  "position": "static",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px 15px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_mobile_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <div class=\"jeg_nav_item jeg_search_wrapper jeg_search_popup_expand\">\n    <a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>\n\t<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div>                    </div>\n                </div>\n\n                        </div>\n    </div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "jeg_mobile_bottombar jeg_mobile_midbar jeg_container normal",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 375,
+   "h": 60
+  },
+  "display": "block",
+  "position": "static",
+  "background": "rgb(0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px solid rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"jeg_mobile_bottombar jeg_mobile_midbar jeg_container normal\">\n    <div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_mobile_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <div class=\"jeg_nav_item jeg_search_wrapper jeg_search_popup_expand\">\n    <a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>\n\t<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div>                    </div>\n                </div>\n\n                        </div>\n    </div>\n</div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "jeg_navbar_mobile",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 375,
+   "h": 60
+  },
+  "display": "block",
+  "position": "relative",
+  "background": "rgb(255, 255, 255)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"jeg_navbar_mobile\" data-mode=\"normal\">\n    <div class=\"jeg_mobile_bottombar jeg_mobile_midbar jeg_container normal\">\n    <div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_mobile_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <div class=\"jeg_nav_item jeg_search_wrapper jeg_search_popup_expand\">\n    <a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>\n\t<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div>                    </div>\n                </div>\n\n                        </div>\n    </div>\n</div></div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "jeg_navbar_mobile_wrapper",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 375,
+   "h": 60
+  },
+  "display": "block",
+  "position": "relative",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "9",
+  "html": "<div class=\"jeg_navbar_mobile_wrapper\">\n            <div class=\"jeg_navbar_mobile\" data-mode=\"normal\">\n    <div class=\"jeg_mobile_bottombar jeg_mobile_midbar jeg_container normal\">\n    <div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item\">\n    <a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>\n</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_mobile_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <div class=\"jeg_nav_item jeg_search_wrapper jeg_search_popup_expand\">\n    <a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>\n\t<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div>                    </div>\n                </div>\n\n                        </div>\n    </div>\n</div></div>\n<div class=\"sticky_blankspace\" style=\"height: 60px;\"></div>        </div>"
+ },
+ {
+  "tag": "div",
+  "id": null,
+  "class": "jeg_viewport",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 375,
+   "h": 6413
+  },
+  "display": "block",
+  "position": "relative",
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<div class=\"jeg_viewport\">\n\n        \n        <div class=\"jeg_header_wrapper\">\n            <div class=\"jeg_header_instagram_wrapper\">\n    </div>\n\n<!-- HEADER -->\n<div class=\"jeg_header normal\">\n    <div class=\"jeg_topbar jeg_container jeg_navbar_wrapper normal\">\n    <div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item jeg_logo jeg_desktop_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\" style=\"padding: 0 0 0 0;\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center  jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_main_menu_wrapper\">\n<div class=\"jeg_mainmenu_wrap\"><ul class=\"jeg_menu jeg_main_menu jeg_menu_style_1 sf-js-enabled sf-arrows\" data-animation=\"slide\" style=\"touch-action: pan-y;\"><li id=\"menu-item-64709\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-64710\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-64711\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science</a></li>\n<li id=\"menu-item-222259\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-222259 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/neuroimaging/\">Neuroscience</a></li>\n<li id=\"menu-item-222839\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-222839 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/about/\">About</a></li>\n</ul></div></div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <!-- Search Icon -->\n<div class=\"jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand\">\n    <a href=\"#\" class=\"jeg_search_toggle\" aria-label=\"Search Button\"><i class=\"fa fa-search\"></i></a>\n    <form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_1\">\n    \t\t<a href=\"https://www.psypost.org/membership-account/membership-levels/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-plus-square\"></i>\n\t\t\tJoin\t\t</a>\n\t\t</div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_2\">\n    \t\t<a href=\"https://www.psypost.org/membership-account/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-user\"></i>\n\t\t\tMy Account\t\t</a>\n\t\t</div>                    </div>\n                </div>\n\n                        </div>\n    </div>\n</div><!-- /.jeg_container --></div><!-- /.jeg_header -->        </div>\n\n        <di"
+ },
+ {
+  "tag": "body",
+  "id": null,
+  "class": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 375,
+   "h": 812
+  },
+  "display": "block",
+  "position": "static",
+  "background": "rgb(255, 255, 255)",
+  "color": "rgb(83, 88, 92)",
+  "padding": "0px",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "zIndex": "auto",
+  "html": "<body class=\"pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal\">\n\n    \n    \n    <div class=\"jeg_ad jeg_ad_top jnews_header_top_ads\">\n        <div class=\"ads-wrapper  jeg_ads_hide_desktop\"></div>    </div>\n\n    <!-- The Main Wrapper\n    ============================================= -->\n    <div class=\"jeg_viewport\">\n\n        \n        <div class=\"jeg_header_wrapper\">\n            <div class=\"jeg_header_instagram_wrapper\">\n    </div>\n\n<!-- HEADER -->\n<div class=\"jeg_header normal\">\n    <div class=\"jeg_topbar jeg_container jeg_navbar_wrapper normal\">\n    <div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item jeg_logo jeg_desktop_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\" style=\"padding: 0 0 0 0;\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center  jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_main_menu_wrapper\">\n<div class=\"jeg_mainmenu_wrap\"><ul class=\"jeg_menu jeg_main_menu jeg_menu_style_1 sf-js-enabled sf-arrows\" data-animation=\"slide\" style=\"touch-action: pan-y;\"><li id=\"menu-item-64709\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-64710\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-64711\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science</a></li>\n<li id=\"menu-item-222259\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-222259 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/neuroimaging/\">Neuroscience</a></li>\n<li id=\"menu-item-222839\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-222839 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/about/\">About</a></li>\n</ul></div></div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <!-- Search Icon -->\n<div class=\"jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand\">\n    <a href=\"#\" class=\"jeg_search_toggle\" aria-label=\"Search Button\"><i class=\"fa fa-search\"></i></a>\n    <form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_1\">\n    \t\t<a href=\"https://www.psypost.org/membership-account/membership-levels/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-plus-square\"></i>\n\t\t\tJoin\t\t</a>\n\t\t</div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_2\">\n    \t\t<a hr"
+ }
+]

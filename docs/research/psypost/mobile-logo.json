@@ -1,0 +1,51 @@
+{
+ "center": {
+  "rect": {
+   "x": 44,
+   "y": 17,
+   "w": 286,
+   "h": 26
+  },
+  "html": "<div class=\"jeg_nav_col jeg_nav_center jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_mobile_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>                    </div>\n                </div>"
+ },
+ "right": {
+  "rect": {
+   "x": 330,
+   "y": 0,
+   "w": 30,
+   "h": 60
+  },
+  "html": "<div class=\"jeg_nav_col jeg_nav_right jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <div class=\"jeg_nav_item jeg_search_wrapper jeg_search_popup_expand\">\n    <a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>\n\t<form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div>                    </div>\n                </div>"
+ },
+ "logo": {
+  "text": "PsyPost",
+  "fontSize": "26px",
+  "fontWeight": "400",
+  "fontFamily": "\"Archivo Black\", Helvetica, Arial, sans-serif",
+  "color": "rgb(255, 255, 255)",
+  "letterSpacing": "-0.68px",
+  "lineHeight": "26px",
+  "rect": {
+   "x": 141,
+   "y": 17,
+   "w": 91,
+   "h": 26
+  }
+ },
+ "searchIcon": {
+  "fontSize": "22px",
+  "color": "rgb(255, 255, 255)",
+  "family": "FontAwesome"
+ },
+ "burgerIcon": {
+  "fontSize": "22px",
+  "color": "rgb(255, 255, 255)",
+  "family": "FontAwesome",
+  "rect": {
+   "x": 15,
+   "y": 18,
+   "w": 19,
+   "h": 22
+  }
+ }
+}

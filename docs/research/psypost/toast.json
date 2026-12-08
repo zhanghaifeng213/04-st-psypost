@@ -1,0 +1,44 @@
+{
+ "beforeScroll": {
+  "html": "<div id=\"paper_toast\">\n\t\t<span id=\"label\"></span>\n\t</div>",
+  "text": "",
+  "rect": {
+   "x": 12,
+   "y": 912,
+   "w": 288,
+   "h": 48
+  },
+  "position": "fixed",
+  "background": "rgb(50, 50, 50)",
+  "color": "rgb(241, 241, 241)",
+  "zIndex": "auto",
+  "opacity": "1",
+  "display": "flex",
+  "boxShadow": "rgba(0, 0, 0, 0.26) 0px 2px 5px 0px",
+  "borderRadius": "2px",
+  "fontSize": "14px",
+  "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+  "padding": "8px 24px"
+ },
+ "afterScroll": {
+  "html": "<div id=\"paper_toast\">\n\t\t<span id=\"label\"></span>\n\t</div>",
+  "text": "",
+  "rect": {
+   "x": 12,
+   "y": 912,
+   "w": 288,
+   "h": 48
+  },
+  "position": "fixed",
+  "background": "rgb(50, 50, 50)",
+  "color": "rgb(241, 241, 241)",
+  "zIndex": "auto",
+  "opacity": "1",
+  "display": "flex",
+  "boxShadow": "rgba(0, 0, 0, 0.26) 0px 2px 5px 0px",
+  "borderRadius": "2px",
+  "fontSize": "14px",
+  "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+  "padding": "8px 24px"
+ }
+}

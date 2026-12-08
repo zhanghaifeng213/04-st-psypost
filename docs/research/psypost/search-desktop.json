@@ -1,0 +1,72 @@
+{
+ "before": {
+  "wrapperClass": "jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand",
+  "bodyClass": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal",
+  "form": {
+   "x": 748,
+   "y": 40,
+   "w": 325,
+   "h": 2,
+   "opacity": "0",
+   "display": "block",
+   "background": "rgb(255, 255, 255)",
+   "boxShadow": "rgba(0, 0, 0, 0.09) 0px 1px 4px 0px",
+   "border": "1px solid rgb(238, 238, 238)",
+   "transition": "height 0.1s"
+  },
+  "input": {
+   "x": 749,
+   "y": 41,
+   "w": 323,
+   "h": 40,
+   "opacity": "1",
+   "display": "inline-block",
+   "background": "rgb(255, 255, 255)",
+   "boxShadow": "rgba(0, 0, 0, 0.08) 0px 0px 15px 0px inset",
+   "border": "1px solid rgb(224, 224, 224)",
+   "transition": "0.25s"
+  },
+  "inputStyle": {
+   "fontSize": "14px",
+   "padding": "7px 30px 7px 14px",
+   "color": "rgb(0, 0, 0)",
+   "border": "1px solid rgb(224, 224, 224)",
+   "boxShadow": "rgba(0, 0, 0, 0.08) 0px 0px 15px 0px inset"
+  }
+ },
+ "after": {
+  "wrapperClass": "jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand",
+  "bodyClass": "pmpro-variation_1 home blog wp-embed-responsive wp-theme-jnews jeg_toggle_light jnews jsc_normal",
+  "form": {
+   "x": 748,
+   "y": 40,
+   "w": 325,
+   "h": 82,
+   "opacity": "1",
+   "display": "block",
+   "background": "rgb(255, 255, 255)",
+   "boxShadow": "rgba(0, 0, 0, 0.09) 0px 1px 4px 0px",
+   "border": "1px solid rgb(238, 238, 238)",
+   "transition": "padding 0.2s, height 0.1s, opacity 0.15s"
+  },
+  "input": {
+   "x": 769,
+   "y": 61,
+   "w": 283,
+   "h": 40,
+   "opacity": "1",
+   "display": "inline-block",
+   "background": "rgb(255, 255, 255)",
+   "boxShadow": "rgba(0, 0, 0, 0.08) 0px 0px 15px 0px inset",
+   "border": "1px solid rgb(224, 224, 224)",
+   "transition": "0.25s"
+  },
+  "inputStyle": {
+   "fontSize": "14px",
+   "padding": "7px 30px 7px 14px",
+   "color": "rgb(0, 0, 0)",
+   "border": "1px solid rgb(224, 224, 224)",
+   "boxShadow": "rgba(0, 0, 0, 0.08) 0px 0px 15px 0px inset"
+  }
+ }
+}

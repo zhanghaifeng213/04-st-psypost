@@ -1,0 +1,66 @@
+{
+ ".jeg_mobile_wrapper": {
+  "rect": {
+   "x": -320,
+   "y": 0,
+   "w": 320,
+   "h": 812
+  },
+  "background": "rgb(255, 255, 255)",
+  "color": "rgb(83, 88, 92)",
+  "display": "block",
+  "position": "fixed",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "html": "<div class=\"jeg_mobile_wrapper\">\n        <div class=\"nav_wrap\">\n    <div class=\"item_main\">\n        <!-- Button -->\n<div class=\"jeg_aside_item\">\n    <div class=\"jeg_nav_item jeg_button_drawer\">\n        \t\t<a href=\"https://www.psypost.org/membership-account/membership-levels/\" class=\"btn default \" target=\"_blank\">\n\t\t\t<i class=\"fa fa-plus-square\"></i>\n\t\t\tSubscribe\t\t</a>\n\t\t    </div>\n</div><div class=\"jeg_aside_item\">\n    <ul class=\"jeg_mobile_menu sf-js-hover sf-js-enabled sf-arrows\" style=\"touch-action: pan-y;\"><li id=\"menu-item-221538\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-221538\"><a href=\"https://www.psypost.org/membership-account/\">My Account</a></li>\n<li id=\"menu-item-64103\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64103\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science Research</a></li>\n<li id=\"menu-item-64104\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64104\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health Research</a></li>\n<li id=\"menu-item-64102\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64102\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology Research</a></li>\n<li id=\"menu-item-67655\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-67655\"><a href=\"https://www.psypost.org/exclusive/drugs/\">Drug Research</a></li>\n<li id=\"menu-item-67656\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-67656\"><a href=\"https://www.psypost.org/exclusive/relationships-sexual-health/\">Relationship Research</a></li>\n<li id=\"menu-item-50543\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-50543\"><a href=\"https://www.psypost.org/about/\">About PsyPost</a></li>\n<li id=\"menu-item-60439\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-60439\"><a href=\"https://www.psypost.org/contact-us/\">Contact</a></li>\n<li id=\"menu-item-60438\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-60438\"><a rel=\"privacy-policy\" href=\"https://www.psypost.org/privacy-policy/\">Privacy Policy</a></li>\n</ul></div>    </div>\n    <div class=\"item_bottom\">\n        <div class=\"jeg_aside_item socials_widget nobg\">\n    <a href=\"https://www.facebook.com/PsyPost/\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Facebook\" class=\"jeg_facebook\"><i class=\"fa fa-facebook\"></i> </a><a href=\"https://twitter.com/PsyPost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Twitter\" class=\"jeg_twitter\"><i class=\"fa fa-twitter\"><span class=\"jeg-icon icon-twitter\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 512 512\"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d=\"M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z\"></path></svg></span></i> </a><a href=\"https://www.linkedin.com/company/psypost/\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on LinkedIn\" class=\"jeg_linkedin\"><i class=\"fa fa-linkedin\"></i> </a><a href=\"https://instagram.com/psypost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Instagram\" class=\"jeg_instagram\"><i class=\"fa fa-instagram\"></i> </a><a href=\"https://www.psypost.org/feed\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on RSS\" class=\"jeg_rss\"><i class=\"fa fa-rss\"></i> </a><a href=\"https://www.youtube.com/channel/UCV5KKRYpertUH3kf6muXOyA\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Youtube\" class=\"jeg_youtube\"><i class=\"fa fa-youtube-play\"></i> </a><a href=\"https://www.threads.net/@psypost\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Threads\" class=\"jeg_threads\"><span class=\"jeg-icon icon-threads\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 448 512\"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d=\"M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z\"></path></svg></span> </a><a href=\"https://bsky.app/profile/psypost.bsky.social\" target=\"_blank\" rel=\"external noopener nofollow\" aria-label=\"Find us on Bluesky\" class=\"jeg_bluesky\"><span class=\"jeg-icon icon-bluesky\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"1em\" viewBox=\"0 0 512 512\"><!--!Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d=\"M111.8 62.2C170.2 105.9 233 194.7 256 242.4c23-47.6 85.8-136.4 144.2-180.2c42.1-31.6 110.3-56 11"
+ },
+ ".jeg_header": {
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  },
+  "background": "rgba(0, 0, 0, 0)",
+  "color": "rgb(83, 88, 92)",
+  "display": "none",
+  "position": "relative",
+  "borderBottom": "0px none rgb(83, 88, 92)",
+  "html": "<div class=\"jeg_header normal\">\n    <div class=\"jeg_topbar jeg_container jeg_navbar_wrapper normal\">\n    <div class=\"container\">\n        <div class=\"jeg_nav_row\">\n            \n                <div class=\"jeg_nav_col jeg_nav_left  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignleft\">\n                        <div class=\"jeg_nav_item jeg_logo jeg_desktop_logo\">\n\t\t\t<div class=\"site-title\">\n\t\t\t<a href=\"https://www.psypost.org/\" aria-label=\"Visit Homepage\" style=\"padding: 0 0 0 0;\">\n\t\t\t\tPsyPost\t\t\t</a>\n\t\t</div>\n\t</div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_center  jeg_nav_grow\">\n                    <div class=\"item_wrap jeg_nav_aligncenter\">\n                        <div class=\"jeg_nav_item jeg_main_menu_wrapper\">\n<div class=\"jeg_mainmenu_wrap\"><ul class=\"jeg_menu jeg_main_menu jeg_menu_style_1 sf-js-enabled sf-arrows\" data-animation=\"slide\" style=\"touch-action: pan-y;\"><li id=\"menu-item-64709\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64709 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/mentalhealth/\">Mental Health</a></li>\n<li id=\"menu-item-64710\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64710 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/social/\">Social Psychology</a></li>\n<li id=\"menu-item-64711\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-64711 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/cognition/\">Cognitive Science</a></li>\n<li id=\"menu-item-222259\" class=\"menu-item menu-item-type-taxonomy menu-item-object-category menu-item-222259 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/exclusive/neuroimaging/\">Neuroscience</a></li>\n<li id=\"menu-item-222839\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-222839 bgnav\" data-item-row=\"default\"><a href=\"https://www.psypost.org/about/\">About</a></li>\n</ul></div></div>\n                    </div>\n                </div>\n\n                \n                <div class=\"jeg_nav_col jeg_nav_right  jeg_nav_normal\">\n                    <div class=\"item_wrap jeg_nav_alignright\">\n                        <!-- Search Icon -->\n<div class=\"jeg_nav_item jeg_search_wrapper search_icon jeg_search_popup_expand\">\n    <a href=\"#\" class=\"jeg_search_toggle\" aria-label=\"Search Button\"><i class=\"fa fa-search\"></i></a>\n    <form action=\"https://www.psypost.org/\" method=\"get\" class=\"jeg_search_form\" target=\"_top\">\n    <input name=\"s\" class=\"jeg_search_input\" placeholder=\"Search...\" type=\"text\" value=\"\" autocomplete=\"off\">\n\t<button aria-label=\"Search Button\" type=\"submit\" class=\"jeg_search_button btn\"><i class=\"fa fa-search\"></i></button>\n</form>\n<!-- jeg_search_hide with_result no_result -->\n<div class=\"jeg_search_result jeg_search_hide with_result\">\n    <div class=\"search-result-wrapper\">\n    </div>\n    <div class=\"search-link search-noresult\">\n        No Result    </div>\n    <div class=\"search-link search-all-button\">\n        <i class=\"fa fa-search\"></i> View All Result    </div>\n</div></div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_1\">\n    \t\t<a href=\"https://www.psypost.org/membership-account/membership-levels/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-plus-square\"></i>\n\t\t\tJoin\t\t</a>\n\t\t</div><!-- Button -->\n<div class=\"jeg_nav_item jeg_button_2\">\n    \t\t<a href=\"https://www.psypost.org/membership-account/\" class=\"btn default \" target=\"_blank\" rel=\"nofollow\">\n\t\t\t<i class=\"fa fa-user\"></i>\n\t\t\tMy Account\t\t</a>\n\t\t</div>                    </div>\n                </div>\n\n                        </div>\n    </div>\n</div><!-- /.jeg_container --></div>"
+ },
+ "logo": {
+  "text": "PsyPost",
+  "fontSize": "32px",
+  "fontFamily": "\"Archivo Black\", Helvetica, Arial, sans-serif",
+  "fontWeight": "700",
+  "color": "rgb(0, 0, 0)",
+  "letterSpacing": "-1.2px",
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0
+  }
+ },
+ "burger": {
+  "html": "<a href=\"#\" aria-label=\"Show Menu\" class=\"toggle_btn jeg_mobile_toggle\"><i class=\"fa fa-bars\"></i></a>",
+  "color": "rgb(255, 255, 255)",
+  "fontSize": "22px",
+  "rect": {
+   "x": 15,
+   "y": 0,
+   "w": 19,
+   "h": 60
+  }
+ },
+ "search": {
+  "html": "<a href=\"#\" aria-label=\"Search Button\" class=\"jeg_search_toggle\"><i class=\"fa fa-search\"></i></a>",
+  "color": "rgb(255, 255, 255)",
+  "fontSize": "22px",
+  "rect": {
+   "x": 340,
+   "y": 0,
+   "w": 20,
+   "h": 60
+  }
+ }
+}

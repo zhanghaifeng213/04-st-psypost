@@ -1,0 +1,904 @@
+[
+ {
+  "cls": "jeg_facebook",
+  "aria": "Find us on Facebook",
+  "href": "https://www.facebook.com/PsyPost/",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 15,
+     "y": 6350,
+     "w": 9,
+     "h": 22
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 15,
+     "y": 6350,
+     "w": 9,
+     "h": 20
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "inline-block",
+   "width": "9.15625px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_twitter",
+  "aria": "Find us on Twitter",
+  "href": "https://twitter.com/PsyPost",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 44,
+     "y": 6350,
+     "w": 16,
+     "h": 22
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 44,
+     "y": 6350,
+     "w": 16,
+     "h": 20
+    }
+   },
+   {
+    "tag": "span",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 44,
+     "y": 6350,
+     "w": 16,
+     "h": 20
+    }
+   },
+   {
+    "tag": "svg",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(160, 160, 160)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 44,
+     "y": 6352,
+     "w": 16,
+     "h": 16
+    }
+   },
+   {
+    "tag": "path",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(160, 160, 160)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 45,
+     "y": 6353,
+     "w": 14,
+     "h": 13
+    }
+   }
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "inline-block",
+   "width": "16px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_linkedin",
+  "aria": "Find us on LinkedIn",
+  "href": "https://www.linkedin.com/company/psypost/",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 80,
+     "y": 6350,
+     "w": 14,
+     "h": 22
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 80,
+     "y": 6350,
+     "w": 14,
+     "h": 20
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "inline-block",
+   "width": "13.7188px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_instagram",
+  "aria": "Find us on Instagram",
+  "href": "https://instagram.com/psypost",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 114,
+     "y": 6350,
+     "w": 14,
+     "h": 22
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 114,
+     "y": 6350,
+     "w": 14,
+     "h": 20
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "inline-block",
+   "width": "13.7188px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_rss",
+  "aria": "Find us on RSS",
+  "href": "https://www.psypost.org/feed",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 148,
+     "y": 6350,
+     "w": 13,
+     "h": 22
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 148,
+     "y": 6350,
+     "w": 13,
+     "h": 20
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "inline-block",
+   "width": "12.5781px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_youtube",
+  "aria": "Find us on Youtube",
+  "href": "https://www.youtube.com/channel/UCV5KKRYpertUH3kf6muXOyA",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 180,
+     "y": 6350,
+     "w": 16,
+     "h": 22
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(168, 168, 170)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 180,
+     "y": 6350,
+     "w": 16,
+     "h": 20
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "inline-block",
+   "width": "16px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_threads",
+  "aria": "Find us on Threads",
+  "href": "https://www.threads.net/@psypost",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 216,
+     "y": 6350,
+     "w": 14,
+     "h": 22
+    }
+   },
+   null,
+   {
+    "tag": "span",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 216,
+     "y": 6350,
+     "w": 14,
+     "h": 22
+    }
+   },
+   {
+    "tag": "svg",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(160, 160, 160)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 216,
+     "y": 6352,
+     "w": 14,
+     "h": 16
+    }
+   },
+   {
+    "tag": "path",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(160, 160, 160)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 217,
+     "y": 6352,
+     "w": 13,
+     "h": 15
+    }
+   }
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "inline-block",
+   "width": "14px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_bluesky",
+  "aria": "Find us on Bluesky",
+  "href": "https://bsky.app/profile/psypost.bsky.social",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 250,
+     "y": 6350,
+     "w": 16,
+     "h": 22
+    }
+   },
+   null,
+   {
+    "tag": "span",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 250,
+     "y": 6350,
+     "w": 16,
+     "h": 22
+    }
+   },
+   {
+    "tag": "svg",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(160, 160, 160)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 250,
+     "y": 6352,
+     "w": 16,
+     "h": 16
+    }
+   },
+   {
+    "tag": "path",
+    "color": "rgba(255, 255, 255, 0.8)",
+    "fill": "rgb(160, 160, 160)",
+    "fontSize": "11px",
+    "fontFamily": "\"Source Serif Pro\", Helvetica, Arial, sans-serif",
+    "lineHeight": "20px",
+    "rect": {
+     "x": 250,
+     "y": 6353,
+     "w": 16,
+     "h": 14
+    }
+   }
+  ],
+  "aStyle": {
+   "marginRight": "0px",
+   "display": "inline-block",
+   "width": "16px",
+   "height": "22px"
+  }
+ },
+ {
+  "cls": "jeg_facebook",
+  "aria": "Find us on Facebook",
+  "href": "https://www.facebook.com/PsyPost/",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -300,
+     "y": 731,
+     "w": 10,
+     "h": 25
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(69, 98, 159)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -300,
+     "y": 731,
+     "w": 10,
+     "h": 25
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "block",
+   "width": "10.2969px",
+   "height": "25.1875px"
+  }
+ },
+ {
+  "cls": "jeg_twitter",
+  "aria": "Find us on Twitter",
+  "href": "https://twitter.com/PsyPost",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -270,
+     "y": 731,
+     "w": 18,
+     "h": 25
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(255, 255, 255)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -270,
+     "y": 731,
+     "w": 18,
+     "h": 25
+    }
+   },
+   {
+    "tag": "span",
+    "color": "rgb(255, 255, 255)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -270,
+     "y": 731,
+     "w": 18,
+     "h": 25
+    }
+   },
+   {
+    "tag": "svg",
+    "color": "rgb(255, 255, 255)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -270,
+     "y": 733,
+     "w": 18,
+     "h": 18
+    }
+   },
+   {
+    "tag": "path",
+    "color": "rgb(255, 255, 255)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -269,
+     "y": 735,
+     "w": 16,
+     "h": 15
+    }
+   }
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "block",
+   "width": "18px",
+   "height": "25.1875px"
+  }
+ },
+ {
+  "cls": "jeg_linkedin",
+  "aria": "Find us on LinkedIn",
+  "href": "https://www.linkedin.com/company/psypost/",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -232,
+     "y": 731,
+     "w": 15,
+     "h": 25
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(0, 131, 187)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -232,
+     "y": 731,
+     "w": 15,
+     "h": 25
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "block",
+   "width": "15.4375px",
+   "height": "25.1875px"
+  }
+ },
+ {
+  "cls": "jeg_instagram",
+  "aria": "Find us on Instagram",
+  "href": "https://instagram.com/psypost",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -196,
+     "y": 731,
+     "w": 15,
+     "h": 25
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(228, 64, 95)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -196,
+     "y": 731,
+     "w": 15,
+     "h": 25
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "block",
+   "width": "15.4375px",
+   "height": "25.1875px"
+  }
+ },
+ {
+  "cls": "jeg_rss",
+  "aria": "Find us on RSS",
+  "href": "https://www.psypost.org/feed",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -161,
+     "y": 731,
+     "w": 14,
+     "h": 25
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(255, 111, 0)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -161,
+     "y": 731,
+     "w": 14,
+     "h": 25
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "block",
+   "width": "14.1562px",
+   "height": "25.1875px"
+  }
+ },
+ {
+  "cls": "jeg_youtube",
+  "aria": "Find us on Youtube",
+  "href": "https://www.youtube.com/channel/UCV5KKRYpertUH3kf6muXOyA",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -127,
+     "y": 731,
+     "w": 18,
+     "h": 25
+    }
+   },
+   {
+    "tag": "i",
+    "color": "rgb(198, 29, 35)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "fontFamily": "FontAwesome",
+    "lineHeight": "25.2px",
+    "rect": {
+     "x": -127,
+     "y": 731,
+     "w": 18,
+     "h": 25
+    }
+   },
+   null,
+   null,
+   null
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "block",
+   "width": "18px",
+   "height": "25.1875px"
+  }
+ },
+ {
+  "cls": "jeg_threads",
+  "aria": "Find us on Threads",
+  "href": "https://www.threads.net/@psypost",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -89,
+     "y": 731,
+     "w": 16,
+     "h": 25
+    }
+   },
+   null,
+   {
+    "tag": "span",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -89,
+     "y": 731,
+     "w": 16,
+     "h": 24
+    }
+   },
+   {
+    "tag": "svg",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -89,
+     "y": 733,
+     "w": 16,
+     "h": 18
+    }
+   },
+   {
+    "tag": "path",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -88,
+     "y": 734,
+     "w": 15,
+     "h": 17
+    }
+   }
+  ],
+  "aStyle": {
+   "marginRight": "20px",
+   "display": "block",
+   "width": "15.75px",
+   "height": "25.1875px"
+  }
+ },
+ {
+  "cls": "jeg_bluesky",
+  "aria": "Find us on Bluesky",
+  "href": "https://bsky.app/profile/psypost.bsky.social",
+  "context": "menu",
+  "layers": [
+   {
+    "tag": "a",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -53,
+     "y": 731,
+     "w": 18,
+     "h": 25
+    }
+   },
+   null,
+   {
+    "tag": "span",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 0, 0)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -53,
+     "y": 731,
+     "w": 18,
+     "h": 24
+    }
+   },
+   {
+    "tag": "svg",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 133, 255)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -53,
+     "y": 733,
+     "w": 18,
+     "h": 18
+    }
+   },
+   {
+    "tag": "path",
+    "color": "rgb(4, 67, 137)",
+    "fill": "rgb(0, 133, 255)",
+    "fontSize": "14px",
+    "fontFamily": "Archivo, Helvetica, Arial, sans-serif",
+    "lineHeight": "19.6px",
+    "rect": {
+     "x": -53,
+     "y": 735,
+     "w": 18,
+     "h": 16
+    }
+   }
+  ],
+  "aStyle": {
+   "marginRight": "0px",
+   "display": "block",
+   "width": "18px",
+   "height": "25.1875px"
+  }
+ }
+]
