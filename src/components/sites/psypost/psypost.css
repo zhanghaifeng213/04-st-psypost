@@ -952,6 +952,13 @@ button {
   border-color: rgb(4, 67, 137);
 }
 
+.jeg_block_loadmore a.loading {
+  color: #fff;
+  background: rgb(4, 67, 137);
+  border-color: rgb(4, 67, 137);
+  pointer-events: none;
+}
+
 /* ---------- footer ---------- */
 
 .jeg_footer_content {
