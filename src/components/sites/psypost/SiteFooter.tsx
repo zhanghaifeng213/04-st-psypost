@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FOOTER, SOCIALS } from "@/data/psypost";
 import { SocialIcons } from "./SocialIcons";
 
@@ -10,7 +11,7 @@ export function SiteFooter() {
             <div className="jeg_about">
               <p>
                 {FOOTER.about}{" "}
-                <a href={FOOTER.aboutLink.href}>{FOOTER.aboutLink.text}</a>
+                <Link href={FOOTER.aboutLink.href}>{FOOTER.aboutLink.text}</Link>
               </p>
             </div>
           </div>
@@ -20,7 +21,11 @@ export function SiteFooter() {
                 <ul>
                   {menu.items.map((item) => (
                     <li key={item.text}>
-                      <a href={item.href}>{item.text}</a>
+                      {item.href.startsWith("http") ? (
+                        <a href={item.href} target="_blank" rel="noopener noreferrer">{item.text}</a>
+                      ) : (
+                        <Link href={item.href}>{item.text}</Link>
+                      )}
                     </li>
                   ))}
                 </ul>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Post } from "@/data/psypost";
 
 interface PostCardProps {
@@ -5,11 +6,13 @@ interface PostCardProps {
 }
 
 export function PostCard({ post }: PostCardProps) {
+  const slug = post.href.replace(/^https:\/\/www\.psypost\.org\//, "").replace(/\/$/, "");
+  
   return (
     <div className="jeg_post">
       <div className="jeg_inner_post">
         <div className="jeg_thumb">
-          <a href={post.href} aria-label={post.ariaLabel}>
+          <Link href={`/post/${slug}`} aria-label={post.ariaLabel}>
             <div className="thumbnail-container">
               {post.image ? (
                 <img
@@ -21,7 +24,7 @@ export function PostCard({ post }: PostCardProps) {
                 />
               ) : null}
             </div>
-          </a>
+          </Link>
         </div>
         <div className="jeg_postblock_content">
           <div className="jeg_post_category">
@@ -30,7 +33,7 @@ export function PostCard({ post }: PostCardProps) {
             </span>
           </div>
           <h3 className="jeg_post_title">
-            <a href={post.href}>{post.title}</a>
+            <Link href={`/post/${slug}`}>{post.title}</Link>
           </h3>
           <div className="jeg_post_meta">
             <div className="jeg_meta_date">

@@ -51,23 +51,23 @@ export const SITE = {
 export const NAV: NavItem[] = [
   {
     "text": "Mental Health",
-    "href": "https://www.psypost.org/exclusive/mentalhealth/"
+    "href": "/exclusive/mentalhealth/"
   },
   {
     "text": "Social Psychology",
-    "href": "https://www.psypost.org/exclusive/social/"
+    "href": "/exclusive/social/"
   },
   {
     "text": "Cognitive Science",
-    "href": "https://www.psypost.org/exclusive/cognition/"
+    "href": "/exclusive/cognition/"
   },
   {
     "text": "Neuroscience",
-    "href": "https://www.psypost.org/exclusive/neuroimaging/"
+    "href": "/exclusive/neuroimaging/"
   },
   {
     "text": "About",
-    "href": "https://www.psypost.org/about/"
+    "href": "/about/"
   }
 ];
 
@@ -97,35 +97,35 @@ export const MOBILE_MENU = {
     ],
     [
       "Cognitive Science Research",
-      "https://www.psypost.org/exclusive/cognition/"
+      "/exclusive/cognition/"
     ],
     [
       "Mental Health Research",
-      "https://www.psypost.org/exclusive/mentalhealth/"
+      "/exclusive/mentalhealth/"
     ],
     [
       "Social Psychology Research",
-      "https://www.psypost.org/exclusive/social/"
+      "/exclusive/social/"
     ],
     [
       "Drug Research",
-      "https://www.psypost.org/exclusive/drugs/"
+      "/exclusive/drugs/"
     ],
     [
       "Relationship Research",
-      "https://www.psypost.org/exclusive/relationships-sexual-health/"
+      "/exclusive/relationships-sexual-health/"
     ],
     [
       "About PsyPost",
-      "https://www.psypost.org/about/"
+      "/about/"
     ],
     [
       "Contact",
-      "https://www.psypost.org/contact-us/"
+      "/contact-us/"
     ],
     [
       "Privacy Policy",
-      "https://www.psypost.org/privacy-policy/"
+      "/privacy-policy/"
     ]
   ],
   "copyright": "(c) PsyPost Media Inc"
@@ -135,7 +135,7 @@ export const FOOTER = {
   about: "PsyPost is a psychology and neuroscience news website dedicated to reporting the latest research on human behavior, cognition, and society.",
   aboutLink: {
   "text": "READ MORE...",
-  "href": "https://www.psypost.org/about/"
+  "href": "/about/"
 },
   menus: [
   {
@@ -143,31 +143,31 @@ export const FOOTER = {
     "items": [
       {
         "text": "Mental Health",
-        "href": "https://www.psypost.org/exclusive/mentalhealth/"
+        "href": "/exclusive/mentalhealth/"
       },
       {
         "text": "Neuroimaging",
-        "href": "https://www.psypost.org/exclusive/neuroimaging/"
+        "href": "/exclusive/neuroimaging/"
       },
       {
         "text": "Personality Psychology",
-        "href": "https://www.psypost.org/exclusive/personality-psychology/"
+        "href": "/exclusive/personality-psychology/"
       },
       {
         "text": "Social Psychology",
-        "href": "https://www.psypost.org/exclusive/social/"
+        "href": "/exclusive/social/"
       },
       {
         "text": "Artificial Intelligence",
-        "href": "https://www.psypost.org/exclusive/artificial-intelligence/"
+        "href": "/exclusive/artificial-intelligence/"
       },
       {
         "text": "Cognitive Science",
-        "href": "https://www.psypost.org/exclusive/cognition/"
+        "href": "/exclusive/cognition/"
       },
       {
         "text": "Psychopharmacology",
-        "href": "https://www.psypost.org/exclusive/drugs/"
+        "href": "/exclusive/drugs/"
       }
     ]
   },
@@ -176,23 +176,23 @@ export const FOOTER = {
     "items": [
       {
         "text": "Contact us",
-        "href": "https://www.psypost.org/contact-us/"
+        "href": "/contact-us/"
       },
       {
         "text": "Disclaimer",
-        "href": "https://www.psypost.org/disclaimer/"
+        "href": "/disclaimer/"
       },
       {
         "text": "Privacy policy",
-        "href": "https://www.psypost.org/privacy-policy/"
+        "href": "/privacy-policy/"
       },
       {
         "text": "Terms and conditions",
-        "href": "https://www.psypost.org/terms-and-conditions/"
+        "href": "/terms-and-conditions/"
       },
       {
         "text": "FAQ",
-        "href": "https://www.psypost.org/about/frequently-asked-questions/"
+        "href": "/about/frequently-asked-questions/"
       },
       {
         "text": "Jobs",

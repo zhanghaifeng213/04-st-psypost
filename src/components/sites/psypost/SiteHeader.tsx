@@ -73,7 +73,7 @@ export function SiteHeader() {
                     <ul className="jeg_main_menu">
                       {NAV.map((item) => (
                         <li key={item.text}>
-                          <a href={item.href}>{item.text}</a>
+                          <Link href={item.href}>{item.text}</Link>
                         </li>
                       ))}
                     </ul>
@@ -212,7 +212,11 @@ export function SiteHeader() {
               <ul className="jeg_mobile_menu">
                 {MOBILE_MENU.links.map(([text, href]) => (
                   <li key={text}>
-                    <a href={href}>{text}</a>
+                    {href.startsWith("http") ? (
+                      <a href={href}>{text}</a>
+                    ) : (
+                      <Link href={href}>{text}</Link>
+                    )}
                   </li>
                 ))}
               </ul>
